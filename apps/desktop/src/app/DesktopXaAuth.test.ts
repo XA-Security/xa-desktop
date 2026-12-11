@@ -92,6 +92,7 @@ const launch = <A, E>(
     Effect.provide(
       DesktopXaAuth.layerWith({
         authBaseUrl: "https://digital.example.test",
+        portalSecret: null,
         supabaseUrl: "https://project.example.test",
         supabaseAnonKey: "anon-key",
       }).pipe(

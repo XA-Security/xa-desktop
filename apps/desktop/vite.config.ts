@@ -38,6 +38,7 @@ const xaAuthConfig =
         authBaseUrl: repoEnv.XA_AUTH_BASE_URL?.trim() || "https://digital.xasecurity.ca",
         supabaseUrl: xaSupabaseUrl,
         supabaseAnonKey: xaSupabaseAnonKey,
+        portalSecret: repoEnv.XA_PORTAL_SECRET?.trim() || null,
       }
     : null;
 const publicConfigDefine = {

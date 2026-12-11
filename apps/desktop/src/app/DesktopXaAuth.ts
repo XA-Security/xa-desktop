@@ -28,6 +28,8 @@ import * as DesktopEnvironment from "./DesktopEnvironment.ts";
 export interface DesktopXaAuthConfig {
   /** Digital XA origin, which owns sign-in and the employee record. */
   readonly authBaseUrl: string;
+  /** Digital XA's firewall lets requests carrying this through; the mobile app sends it too. */
+  readonly portalSecret: string | null;
   readonly supabaseUrl: string;
   readonly supabaseAnonKey: string;
 }
@@ -217,19 +219,25 @@ export const make = Effect.fn("DesktopXaAuth.make")(function* (config: DesktopXa
 
   const send = (request: HttpClientRequest.HttpClientRequest) =>
     httpClient.execute(request.pipe(HttpClientRequest.acceptJson)).pipe(
+      // Digital XA and Supabase always answer in JSON. Anything else came from something in
+      // front of them, such as a firewall challenge page, so it counts as not reaching them.
       Effect.flatMap((response) =>
-        response.json.pipe(
-          Effect.orElseSucceed((): unknown => null),
-          Effect.map((body): HttpReply => ({ status: response.status, body })),
-        ),
+        Effect.map(response.json, (body): HttpReply => ({ status: response.status, body })),
       ),
       Effect.timeout(REQUEST_TIMEOUT),
       Effect.option,
     );
 
+  const withPortalSecret =
+    (settings: DesktopXaAuthConfig) => (request: HttpClientRequest.HttpClientRequest) =>
+      settings.portalSecret === null
+        ? request
+        : HttpClientRequest.setHeader(request, "x-portal-secret", settings.portalSecret);
+
   const readProfile = (settings: DesktopXaAuthConfig, accessToken: string) =>
     send(
       HttpClientRequest.get(new URL("/api/portal/me", settings.authBaseUrl)).pipe(
+        withPortalSecret(settings),
         HttpClientRequest.setHeader("authorization", `Bearer ${accessToken}`),
       ),
     );
@@ -318,6 +326,7 @@ export const make = Effect.fn("DesktopXaAuth.make")(function* (config: DesktopXa
   const postToPortal = (settings: DesktopXaAuthConfig, path: string, body: object) =>
     send(
       HttpClientRequest.post(new URL(path, settings.authBaseUrl)).pipe(
+        withPortalSecret(settings),
         HttpClientRequest.bodyJsonUnsafe(body),
       ),
     );
