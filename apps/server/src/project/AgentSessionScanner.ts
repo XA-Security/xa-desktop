@@ -926,7 +926,9 @@ function isT3ManagedWorktree(
   const normalized = normalizeForWorktreeMatch(candidatePath, caseFold);
   return (
     normalized.startsWith(normalizeForWorktreeMatch(worktreesDir, caseFold)) ||
-    normalized.includes("/.xacode/worktrees/")
+    normalized.includes("/.xacode/worktrees/") ||
+    // An upstream T3 Code install on the same machine keeps its sandboxes here.
+    normalized.includes("/.t3/worktrees/")
   );
 }
 
