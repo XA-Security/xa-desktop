@@ -120,6 +120,32 @@ export const DesktopAppBrandingSchema = Schema.Struct({
   displayName: Schema.String,
 });
 
+/** Why the app is locked, or null while an active employee is signed in. */
+export const DesktopXaAuthLockReasonSchema = Schema.Literals([
+  "not-configured",
+  "signed-out",
+  "session-ended",
+  "not-active",
+  "offline-too-long",
+]);
+export type DesktopXaAuthLockReason = typeof DesktopXaAuthLockReasonSchema.Type;
+
+export const DesktopXaAuthStateSchema = Schema.Struct({
+  status: Schema.Literals(["checking", "active", "locked"]),
+  reason: Schema.NullOr(DesktopXaAuthLockReasonSchema),
+  employeeName: Schema.NullOr(Schema.String),
+});
+export type DesktopXaAuthState = typeof DesktopXaAuthStateSchema.Type;
+
+export const DesktopXaAuthActionResultSchema = Schema.Struct({
+  ok: Schema.Boolean,
+  error: Schema.NullOr(Schema.Literals(["not-configured", "unreachable", "rejected"])),
+  /** Digital XA's own wording for a rejected request, such as an unknown phone number. */
+  serverMessage: Schema.NullOr(Schema.String),
+  state: DesktopXaAuthStateSchema,
+});
+export type DesktopXaAuthActionResult = typeof DesktopXaAuthActionResultSchema.Type;
+
 export const DesktopSnapShotMode = Schema.Literals(["direct", "portal", "unavailable"]);
 export type DesktopSnapShotMode = typeof DesktopSnapShotMode.Type;
 
@@ -1171,6 +1197,19 @@ export interface DesktopBridge {
   /** The environment ID recorded in this app's T3 home, such as its own machine's background service. */
   getHostEnvironmentId?: () => Promise<string | null>;
   getLocalEnvironmentBearerToken: () => Promise<string>;
+  /** Digital XA sign-in: the app stays locked until an active employee is signed in. */
+  xaAuth: {
+    getState: () => Promise<DesktopXaAuthState>;
+    /** Asks Digital XA again now, instead of waiting for the next scheduled check. */
+    checkNow: () => Promise<DesktopXaAuthState>;
+    sendCode: (phone: string) => Promise<DesktopXaAuthActionResult>;
+    verifyCode: (input: {
+      readonly phone: string;
+      readonly code: string;
+    }) => Promise<DesktopXaAuthActionResult>;
+    signOut: () => Promise<DesktopXaAuthState>;
+    onState: (listener: (state: DesktopXaAuthState) => void) => () => void;
+  };
   getClientSettings: () => Promise<ClientSettings | null>;
   setClientSettings: (settings: ClientSettings) => Promise<void>;
   getConnectionCatalog: () => Promise<string | null>;

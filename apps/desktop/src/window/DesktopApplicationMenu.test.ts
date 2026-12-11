@@ -18,6 +18,7 @@ import * as ElectronApp from "../electron/ElectronApp.ts";
 import * as ElectronDialog from "../electron/ElectronDialog.ts";
 import * as ElectronMenu from "../electron/ElectronMenu.ts";
 import * as DesktopCustomFrontend from "../app/DesktopCustomFrontend.ts";
+import * as DesktopXaAuth from "../app/DesktopXaAuth.ts";
 import * as ElectronShell from "../electron/ElectronShell.ts";
 import * as DesktopAppSettings from "../settings/DesktopAppSettings.ts";
 import * as ElectronWindow from "../electron/ElectronWindow.ts";
@@ -154,6 +155,9 @@ const configureMenu = (
           ),
         ),
         Layer.provideMerge(DesktopCustomFrontend.layer),
+        Layer.provideMerge(
+          DesktopXaAuth.layerTest({ status: "active", reason: null, employeeName: "Test" }),
+        ),
         Layer.provideMerge(layerDesktopWindow(selectedAction)),
         Layer.provideMerge(DesktopAppSettings.layerTest()),
         Layer.provideMerge(ElectronShell.layer),

@@ -29,7 +29,19 @@ const connectConfig: DesktopBridge["connectConfig"] =
   clerkPublishableKey && clerkJwtTemplate && relayUrl
     ? { clerkPublishableKey, clerkJwtTemplate, relayUrl }
     : null;
+const xaSupabaseUrl = repoEnv.XA_SUPABASE_URL?.trim();
+const xaSupabaseAnonKey = repoEnv.XA_SUPABASE_ANON_KEY?.trim();
+// Without both, the build has no way to check employees and stays locked.
+const xaAuthConfig =
+  xaSupabaseUrl && xaSupabaseAnonKey
+    ? {
+        authBaseUrl: repoEnv.XA_AUTH_BASE_URL?.trim() || "https://digital.xasecurity.ca",
+        supabaseUrl: xaSupabaseUrl,
+        supabaseAnonKey: xaSupabaseAnonKey,
+      }
+    : null;
 const publicConfigDefine = {
+  __XA_BUILD_AUTH_CONFIG__: JSON.stringify(xaAuthConfig),
   __T3CODE_BUILD_CLERK_PUBLISHABLE_KEY__: JSON.stringify(clerkPublishableKey ?? ""),
   __T3CODE_BUILD_CONNECT_CONFIG__: JSON.stringify(connectConfig),
 };

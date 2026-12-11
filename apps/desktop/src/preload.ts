@@ -169,6 +169,23 @@ contextBridge.exposeInMainWorld("desktopBridge", {
   },
   getLocalEnvironmentBearerToken: () =>
     ipcRenderer.invoke(IpcChannels.GET_LOCAL_ENVIRONMENT_BEARER_TOKEN_CHANNEL),
+  xaAuth: {
+    getState: () => ipcRenderer.invoke(IpcChannels.XA_AUTH_GET_STATE_CHANNEL),
+    checkNow: () => ipcRenderer.invoke(IpcChannels.XA_AUTH_CHECK_NOW_CHANNEL),
+    sendCode: (phone) => ipcRenderer.invoke(IpcChannels.XA_AUTH_SEND_CODE_CHANNEL, phone),
+    verifyCode: (input) => ipcRenderer.invoke(IpcChannels.XA_AUTH_VERIFY_CODE_CHANNEL, input),
+    signOut: () => ipcRenderer.invoke(IpcChannels.XA_AUTH_SIGN_OUT_CHANNEL),
+    onState: (listener) => {
+      const wrappedListener = (_event: Electron.IpcRendererEvent, state: unknown) => {
+        if (typeof state !== "object" || state === null) return;
+        listener(state as Parameters<typeof listener>[0]);
+      };
+      ipcRenderer.on(IpcChannels.XA_AUTH_STATE_CHANNEL, wrappedListener);
+      return () => {
+        ipcRenderer.removeListener(IpcChannels.XA_AUTH_STATE_CHANNEL, wrappedListener);
+      };
+    },
+  },
   getLocalEnvironmentEnabled: () => {
     cachedLocalEnvironmentEnabled ??=
       ipcRenderer.sendSync(IpcChannels.GET_LOCAL_ENVIRONMENT_ENABLED_CHANNEL) !== false;

@@ -12,6 +12,8 @@ import * as SecureRandom from "effect/crypto/SecureRandom";
 import * as ElectronApp from "../electron/ElectronApp.ts";
 import * as ElectronDialog from "../electron/ElectronDialog.ts";
 import * as ElectronProtocol from "../electron/ElectronProtocol.ts";
+import * as ElectronWindow from "../electron/ElectronWindow.ts";
+import * as IpcChannels from "../ipc/channels.ts";
 import * as ElectronSafeStorage from "../electron/ElectronSafeStorage.ts";
 import { installDesktopIpcHandlers } from "../ipc/DesktopIpcHandlers.ts";
 import * as DesktopAppActivation from "./DesktopAppActivation.ts";
@@ -39,6 +41,7 @@ import * as DesktopAppSettings from "../settings/DesktopAppSettings.ts";
 import * as DesktopShellEnvironment from "../shell/DesktopShellEnvironment.ts";
 import * as DesktopStartupRecovery from "./DesktopStartupRecovery.ts";
 import * as DesktopState from "./DesktopState.ts";
+import * as DesktopXaAuth from "./DesktopXaAuth.ts";
 import * as DesktopRemoteUpdates from "../updates/DesktopRemoteUpdates.ts";
 import * as DesktopUpdates from "../updates/DesktopUpdates.ts";
 import * as DesktopSnapShot from "../snapShot/DesktopSnapShot.ts";
@@ -201,6 +204,32 @@ const restartOnFeatureFlagChange = Effect.fn("desktop.restartOnFeatureFlagChange
   );
 });
 
+// Losing access ends the local backend, and with it the sessions and agents it was running.
+const stopBackendWhileLocked = Effect.fn("desktop.stopBackendWhileLocked")(function* (
+  backend: DesktopBackendPool.DesktopBackendInstance,
+) {
+  const xaAuth = yield* DesktopXaAuth.DesktopXaAuth;
+  let wasActive = false;
+  let stoppedForLock = false;
+  yield* xaAuth.changes.pipe(
+    Stream.runForEach((state) =>
+      Effect.gen(function* () {
+        if (state.status === "locked" && wasActive) {
+          yield* logBootstrapInfo("stopping backend: Digital XA access ended", {
+            reason: state.reason,
+          });
+          yield* backend.stop();
+          stoppedForLock = true;
+        } else if (state.status === "active" && stoppedForLock) {
+          stoppedForLock = false;
+          yield* backend.start;
+        }
+        wasActive = state.status === "active";
+      }),
+    ),
+  );
+});
+
 const startLocalBackend = Effect.gen(function* () {
   const state = yield* DesktopState.DesktopState;
   const environment = yield* DesktopEnvironment.DesktopEnvironment;
@@ -300,6 +329,7 @@ const startLocalBackend = Effect.gen(function* () {
   yield* primaryBackend.start;
   yield* logBootstrapInfo("bootstrap backend start requested");
   yield* Effect.forkScoped(restartOnFeatureFlagChange(primaryBackend));
+  yield* Effect.forkScoped(stopBackendWhileLocked(primaryBackend));
   // The renderer asks for this token first; minting it at readiness saves a round trip.
   yield* Effect.forkScoped(
     (yield* DesktopLocalEnvironmentAuth.DesktopLocalEnvironmentAuth).getBearerToken.pipe(
@@ -440,6 +470,17 @@ const startup = Effect.gen(function* () {
   // Sets canInstallUpdates, which the backend bootstrap payload reads.
   yield* updates.configure;
   yield* DesktopRemoteUpdates.listen;
+  // The window opens on the sign-in screen meanwhile; nothing is usable until this check passes.
+  const xaAuth = yield* DesktopXaAuth.DesktopXaAuth;
+  const electronWindow = yield* ElectronWindow.ElectronWindow;
+  yield* Effect.forkScoped(
+    xaAuth.changes.pipe(
+      Stream.runForEach((state) =>
+        electronWindow.sendAll(IpcChannels.XA_AUTH_STATE_CHANNEL, state),
+      ),
+    ),
+  );
+  yield* Effect.forkScoped(xaAuth.start);
   yield* DesktopStartupRecovery.listen;
   // Resolve the saved frontend alongside the backend so the first window usually loads it.
   const frontendStarted = yield* Effect.forkScoped(

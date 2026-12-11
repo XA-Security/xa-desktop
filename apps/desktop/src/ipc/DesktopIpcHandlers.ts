@@ -41,6 +41,13 @@ import {
   setUpdateChannel,
 } from "./methods/updates.ts";
 import {
+  checkXaAuthNow,
+  getXaAuthState,
+  sendXaAuthCode,
+  signOutOfXa,
+  verifyXaAuthCode,
+} from "./methods/xaAuth.ts";
+import {
   getAppBranding,
   isCustomFrontend,
   restoreBundledFrontend,
@@ -189,6 +196,11 @@ export const installDesktopIpcHandlers = Effect.fn("desktop.ipc.installHandlers"
   yield* ipc.handle(revealThreadPopout);
   yield* ipc.handle(syncHtmlFullscreen);
   yield* ipc.handle(probeRemoteEditors);
+  yield* ipc.handle(getXaAuthState);
+  yield* ipc.handle(checkXaAuthNow);
+  yield* ipc.handle(sendXaAuthCode);
+  yield* ipc.handle(verifyXaAuthCode);
+  yield* ipc.handle(signOutOfXa);
   yield* ipc.handle(getUpdateState);
   yield* ipc.handle(setUpdateChannel);
   yield* ipc.handle(downloadUpdate);

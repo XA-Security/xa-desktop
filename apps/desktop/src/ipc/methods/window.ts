@@ -27,6 +27,7 @@ import * as Option from "effect/Option";
 import * as Schema from "effect/Schema";
 import * as Ref from "effect/Ref";
 import * as DesktopState from "../../app/DesktopState.ts";
+import * as DesktopXaAuth from "../../app/DesktopXaAuth.ts";
 
 import * as DesktopBackendConfiguration from "../../backend/DesktopBackendConfiguration.ts";
 import * as DesktopBackendManager from "../../backend/DesktopBackendManager.ts";
@@ -207,6 +208,8 @@ export const getLocalEnvironmentBootstraps = DesktopIpc.makeSyncIpcMethod({
     const pool = yield* DesktopBackendPool.DesktopBackendPool;
     const configuration = yield* DesktopBackendConfiguration.DesktopBackendConfiguration;
     const instances = yield* pool.list;
+    // A locked app learns where its backends are but gets no credential for them.
+    const signedIn = yield* (yield* DesktopXaAuth.DesktopXaAuth).isActive;
     const bootstraps: DesktopEnvironmentBootstrap[] = [];
     for (const instance of instances) {
       const isPrimary = instance.id === PRIMARY_LOCAL_ENVIRONMENT_ID;
@@ -241,7 +244,7 @@ export const getLocalEnvironmentBootstraps = DesktopIpc.makeSyncIpcMethod({
         wsBaseUrl: toWebSocketBaseUrl(httpBaseUrl),
         // The renderer uses this token with httpBaseUrl once the backend has reported ready.
         // Use the current window's derived token; the launch config's token may be stale.
-        ...(!snapshot.ready
+        ...(!snapshot.ready || !signedIn
           ? {}
           : bootstrap.desktopBootstrapSecret
             ? { bootstrapToken: yield* configuration.currentBootstrapToken }
@@ -267,6 +270,7 @@ export const getLocalEnvironmentBearerToken = DesktopIpc.makeIpcMethod({
   payload: Schema.Void,
   result: Schema.String,
   handler: Effect.fn("desktop.ipc.window.getLocalEnvironmentBearerToken")(function* () {
+    yield* (yield* DesktopXaAuth.DesktopXaAuth).requireActive;
     const localAuth = yield* DesktopLocalEnvironmentAuth.DesktopLocalEnvironmentAuth;
     return yield* localAuth.getBearerToken;
   }),

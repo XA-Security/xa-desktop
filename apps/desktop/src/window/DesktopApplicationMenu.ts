@@ -16,6 +16,7 @@ import * as DesktopCustomFrontend from "../app/DesktopCustomFrontend.ts";
 import * as ElectronShell from "../electron/ElectronShell.ts";
 import * as ElectronWindow from "../electron/ElectronWindow.ts";
 import * as DesktopEnvironment from "../app/DesktopEnvironment.ts";
+import * as DesktopXaAuth from "../app/DesktopXaAuth.ts";
 import { applyLanguage, m, onLocaleChange } from "../i18n/messages.ts";
 import * as DesktopAppSettings from "../settings/DesktopAppSettings.ts";
 import * as DesktopClientSettings from "../settings/DesktopClientSettings.ts";
@@ -184,6 +185,7 @@ export const make = Effect.gen(function* () {
   const environment = yield* DesktopEnvironment.DesktopEnvironment;
   const electronApp = yield* ElectronApp.ElectronApp;
   const clientSettings = yield* Effect.serviceOption(DesktopClientSettings.DesktopClientSettings);
+  const xaAuth = yield* DesktopXaAuth.DesktopXaAuth;
   const context = yield* Effect.context<DesktopApplicationMenuRuntimeServices>();
   const runPromise = Effect.runPromiseWith(context);
   const runFork = Effect.runForkWith(context);
@@ -241,6 +243,11 @@ export const make = Effect.gen(function* () {
     const mainContentsClick = (command: DesktopWindow.MainWindowContentsCommand) => () => {
       runMenuEffect(command, runMainContentsCommand(command));
     };
+    // Signing out locks the app: the renderer returns to the sign-in screen.
+    const signOutItem: Electron.MenuItemConstructorOptions = {
+      label: m(msg("Sign Out of Digital XA")),
+      click: () => runMenuEffect("xa-sign-out", Effect.asVoid(xaAuth.signOut)),
+    };
     const template: Electron.MenuItemConstructorOptions[] = [];
 
     if (environment.platform === "darwin") {
@@ -258,6 +265,7 @@ export const make = Effect.gen(function* () {
             accelerator: "CmdOrCtrl+,",
             click: settingsClick,
           },
+          signOutItem,
           { type: "separator" },
           { role: "services", label: m(msg({ context: "macOS app menu item" })`Services`) },
           { type: "separator" },
@@ -285,6 +293,7 @@ export const make = Effect.gen(function* () {
                   accelerator: "CmdOrCtrl+,",
                   click: settingsClick,
                 },
+                signOutItem,
                 { type: "separator" as const },
               ]),
           {
