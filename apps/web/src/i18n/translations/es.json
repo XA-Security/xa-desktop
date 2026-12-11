@@ -16,10 +16,10 @@
   "ece7c59acc26a52f": "Resolviendo deltas",
   "72ff7998c0bc5796": "Haciendo checkout de archivos",
   "f999afca00c8768e": "Detenido",
-  "1c0b60942485e277": [["organization"], " gestiona las actualizaciones de T3 Code."],
-  "3790963245580be2": [
+  "cea5fa8b7922e775": [["organization"], " gestiona las actualizaciones de XA Code."],
+  "1070922531c53046": [
     ["organization"],
-    " gestiona las actualizaciones de T3 Code. Solo se pueden instalar versiones estables."
+    " gestiona las actualizaciones de XA Code. Solo se pueden instalar versiones estables."
   ],
   "78f24f0bffc911e5": [["organization"], " limita los hilos a Supervisado."],
   "3d01047596ba4f86": [["organization"], " limita los hilos a Aceptar ediciones automáticamente."],
@@ -34,7 +34,7 @@
     ["organization"],
     " no permite conectarse desde otros dispositivos."
   ],
-  "9f63780fba436eaf": ["La política de ", ["organization"], " no permite T3 Connect."],
+  "f5c8f9bbe23d97b6": ["La política de ", ["organization"], " no permite XA Connect."],
   "ce3cd163937e0408": ["La política de ", ["organization"], " no permite tareas de webhook."],
   "dd55ffa14363ed2b": [
     "La política de ",
@@ -58,7 +58,7 @@
   "173fdc5b4643db9d": "No está instalado en esta máquina.",
   "844111bf06abda7b": "Necesita acceso al Llavero para leer sus cookies.",
   "5200d1e06ba2b6af": "No hay clave de cifrado en tu Llavero. Inicia sesión una vez en ese navegador y vuelve a intentarlo.",
-  "5ca851d41763ed6e": "Concede a T3 Code acceso total al disco en Ajustes del Sistema → Privacidad y seguridad y vuelve a intentarlo.",
+  "a29eea7afc8c5e83": "Concede an XA Code acceso total al disco en Ajustes del Sistema → Privacidad y seguridad y vuelve a intentarlo.",
   "0014fd338f658c7e": "Cierra primero el navegador para poder leer su base de datos de cookies.",
   "a9c9b92f663fa340": "No se puede importar desde este navegador en esta plataforma.",
   "d8429a8868b599d8": "No se pudo acceder al llavero del sistema. Asegúrate de que el llavero de tu escritorio está en ejecución y desbloqueado y vuelve a intentarlo.",
@@ -262,8 +262,8 @@
   "36f90da0385c22bf": ["Conectando con ", ["target"], "…"],
   "a225a064cdcfc41a": [["target"], " aún no ha aprobado este dispositivo."],
   "9a0dec0467a9d35e": ["No se pudo conectar con ", ["target"], "."],
-  "308d0f4d21435be5": [["target"], " no está en línea en T3 Code."],
-  "8b02d3cdb4d6ac64": "Inicia T3 Code allí y vuelve a conectar para vincular sin un código de emparejamiento.",
+  "0b699633143b5d8d": [["target"], " no está en línea en XA Code."],
+  "33b0618c4009f1b4": "Inicia XA Code allí y vuelve a conectar para vincular sin un código de emparejamiento.",
   "3286abe604774ebb": "Esperando una respuesta en el hilo original",
   "c2214771bde36125": "Se vinculó una máquina",
   "2cf067643b7be5e5": ["Se vinculó ", ["target"]],
@@ -2667,9 +2667,9 @@
   "01072a167f10eb08": "Compactando…",
   "cd7b04b6cf312a8e": "Compactado automáticamente antes de que caducara la caché",
   "29996e99c60908c9": "Contexto compactado antes de enviar",
-  "b4dc01021faf4127": "Vincula este entorno a T3 Connect para tener una URL pública.",
-  "c197c95f5ed66584": "Solo este equipo puede llamar a esta dirección. Vincula T3 Connect para tener una URL pública.",
-  "656bc2938fa43ab7": "Funciona donde se pueda acceder a la dirección de este entorno, por ejemplo a través de Tailscale o de tu propio proxy. Vincula T3 Connect para tener una URL pública.",
+  "917213d6e9c4518d": "Vincula este entorno an XA Connect para tener una URL pública.",
+  "9aa120503962425d": "Solo este equipo puede llamar a esta dirección. Vincula XA Connect para tener una URL pública.",
+  "d5e9854460c22fc0": "Funciona donde se pueda acceder a la dirección de este entorno, por ejemplo a través de Tailscale o de tu propio proxy. Vincula XA Connect para tener una URL pública.",
   "50bf2c8a1914d74d": "Ya no está registrado en este servidor",
   "ff740b9a85183f7a": "Se ejecuta como parte de otros flujos de trabajo",
   "3a22d6e521b377c5": "Se inicia a mano",
@@ -2707,7 +2707,7 @@
   ],
   "f2364cf2e915fb11": "No se pudo crear la prueba de autorización del websocket.",
   "fa218ed09d743bea": "Tu inicio de sesión en la nube cambió. Vuelve a iniciar sesión para autorizar el entorno.",
-  "b333695edbedd54d": "Esperando a que cargue el inicio de sesión de T3 Connect.",
+  "2af12a80d4893ac2": "Esperando a que cargue el inicio de sesión de XA Connect.",
   "84d2e00915e85ac4": "No se pudo crear la prueba de autorización del entorno.",
   "bb92b468263bf828": "No se pudo cargar la clave de autorización del entorno.",
   "10a08bee0ec77b65": "Se agotó el tiempo al renovar la credencial del entorno.",
@@ -2716,56 +2716,56 @@
     ["host"],
     "."
   ],
-  "c74f5d4944999841": [
-    "Este cliente necesita un servidor más reciente. Actualiza T3 Code en ",
+  "ad624e8f1bacc628": [
+    "Este cliente necesita un servidor más reciente. Actualiza XA Code en ",
     ["host"],
     " para conectarte."
   ],
   "061db4286660c980": "Este dispositivo no tiene conexión",
-  "7ada273df5553bca": "Este dispositivo aún está cargando su inicio de sesión de T3 Connect",
+  "055dadf93b0d423b": "Este dispositivo aún está cargando su inicio de sesión de XA Connect",
   "bc1e9f13486ec3a5": [["host"], " está esperando a que alguien apruebe este dispositivo"],
-  "48914c27b7c236c1": [["host"], " ejecuta una versión antigua de T3 Code"],
+  "4d083a253e251dcf": [["host"], " ejecuta una versión antigua de XA Code"],
   "1264a8595d7f54c0": "El reloj de este dispositivo no está en hora",
   "4b3c32488aeb6888": ["La sesión de este dispositivo en ", ["host"], " caducó"],
   "4f999b756625e3c9": ["El acceso de este dispositivo a ", ["host"], " fue revocado"],
-  "2c0262f6931c8c4d": [
-    "T3 Code en ",
+  "0c9ed46bc32eb2a0": [
+    "XA Code en ",
     ["host"],
     " no recibió el inicio de sesión de este dispositivo"
   ],
-  "96b19540d3b0d48b": "T3 Connect rechazó la prueba de inicio de sesión de este dispositivo",
-  "133b5b6c6db541b9": [
-    "T3 Code en ",
+  "801f4ddeace8c177": "XA Connect rechazó la prueba de inicio de sesión de este dispositivo",
+  "060cb89c9237e9da": [
+    "XA Code en ",
     ["host"],
     " rechazó la prueba de inicio de sesión de este dispositivo"
   ],
-  "7f1fbbeca06af652": [["host"], " no está vinculado a tu cuenta de T3 Connect"],
-  "a74cb03733de05dd": "T3 Connect devolvió un error",
+  "7ecd15016f112561": [["host"], " no está vinculado a tu cuenta de XA Connect"],
+  "4df20cca94da049d": "XA Connect devolvió un error",
   "9cb566bb725d2984": ["El túnel de ", ["host"], " aún se está configurando"],
-  "57dea97fc7fb406f": ["T3 Connect no está activado en ", ["host"]],
+  "e6e324d6d206a879": ["XA Connect no está activado en ", ["host"]],
   "ec84381209552a7a": ["El túnel de ", ["host"], " no tiene conexión"],
-  "ff7dd3aab2eb7853": ["El túnel funciona, pero T3 Code en ", ["host"], " no respondió"],
-  "d5e292bd317ce0f5": ["T3 Code en ", ["host"], " envió una respuesta inesperada"],
+  "c0709800f48470a1": ["El túnel funciona, pero XA Code en ", ["host"], " no respondió"],
+  "4a29d9398fe36793": ["XA Code en ", ["host"], " envió una respuesta inesperada"],
   "1eaee247ae41504e": ["No se pudo resolver la dirección del túnel de ", ["host"]],
   "e10f24b8aaffb6cc": ["Falló la conexión segura con el túnel de ", ["host"]],
   "89afd6fd3f7e1da0": ["El túnel de ", ["host"], " rechazó la conexión"],
   "b55a208cde6310e5": [["host"], " no respondió a tiempo"],
   "0e7c41f9168ff3d4": "Este dispositivo no pudo preparar la conexión",
-  "232d79ff914c910d": "T3 Connect no aceptó el inicio de sesión de este dispositivo",
-  "c987a6d0235cc6c4": "Este dispositivo no puede acceder a T3 Connect",
+  "43605f263f0e305c": "XA Connect no aceptó el inicio de sesión de este dispositivo",
+  "010eb70d2ff60a35": "Este dispositivo no puede acceder an XA Connect",
   "8f820ec6dbabefd2": ["Este dispositivo no puede acceder al túnel de ", ["host"]],
-  "5ec39810fe974f5c": ["T3 Connect no pudo acceder al túnel de ", ["host"]],
+  "20a93ae741fa04e2": ["XA Connect no pudo acceder al túnel de ", ["host"]],
   "99764ff16fb386f2": ["Este dispositivo no tiene permiso para acceder a ", ["host"]],
-  "51ae508ed80acee6": ["T3 Code en ", ["host"], " no aceptó este dispositivo"],
-  "0bdc021cb93821d7": ["T3 Code en ", ["host"], " no respondió"],
+  "01c4cf65b5666932": ["XA Code en ", ["host"], " no aceptó este dispositivo"],
+  "28944a8760b57fce": ["XA Code en ", ["host"], " no respondió"],
   "bb54c41bcdcd711b": [
     "En ",
     ["host"],
     ", revisa Ajustes > Compartir y acceso o ejecuta `t3 connect status`."
   ],
-  "b3fb340aca1c3cf1": "Conecta este dispositivo a internet. T3 Code se vuelve a conectar solo.",
-  "6c121f1343c70355": "Espera un momento. T3 Code lo reintenta solo.",
-  "50aa3d832d08ed63": "Si sigue esperando, recarga o reinicia T3 Code en este dispositivo.",
+  "83d6ba5f74e04e03": "Conecta este dispositivo a internet. XA Code se vuelve a conectar solo.",
+  "573d25ab28008224": "Espera un momento. XA Code lo reintenta solo.",
+  "47fadb902e373d38": "Si sigue esperando, recarga o reinicia XA Code en este dispositivo.",
   "d8acbd125d2486c5": [
     "En un dispositivo ya conectado a ",
     ["host"],
@@ -2785,16 +2785,16 @@
     ["host"],
     "."
   ],
-  "2cdb53a074eaf3e2": ["Actualiza T3 Code en ", ["host"], "."],
+  "4f8f963da1ea9cca": ["Actualiza XA Code en ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Activa la fecha y hora automáticas en este dispositivo y en ",
     ["host"],
     ", y vuelve a intentarlo."
   ],
-  "f121312ffb55e385": [
+  "e0cc881ca58f035c": [
     "La sesión de este dispositivo en ",
     ["host"],
-    " caducó. Reintenta o cierra sesión en T3 Connect y vuelve a iniciar sesión."
+    " caducó. Reintenta o cierra sesión en XA Connect y vuelve a iniciar sesión."
   ],
   "296de0abdaad2844": [
     "La sesión de este dispositivo en ",
@@ -2817,7 +2817,7 @@
     ["host"],
     "."
   ],
-  "2e7dc4607c528a79": "Reintenta. Si sigue fallando, cierra sesión en T3 Connect y vuelve a iniciar sesión.",
+  "544889da9da47f5a": "Reintenta. Si sigue fallando, cierra sesión en XA Connect y vuelve a iniciar sesión.",
   "16c7db717f07a9cc": [
     "Comprueba si un proxy inverso delante de ",
     ["host"],
@@ -2830,38 +2830,38 @@
     ["host"],
     ", o empareja este dispositivo de nuevo."
   ],
-  "959db46811a67482": "Comprueba que este dispositivo ha iniciado sesión en la misma cuenta de T3 Connect que el host.",
-  "08623649139481e8": ["En ", ["host"], ", abre Ajustes > Compartir y acceso y activa T3 Connect."],
-  "5aa542d96a0586e4": "Espera un minuto. T3 Code lo reintenta solo.",
-  "da20a85d67fc4a71": "Espera unos minutos. T3 Code lo reintenta solo.",
+  "d37022b76adcd4c9": "Comprueba que este dispositivo ha iniciado sesión en la misma cuenta de XA Connect que el host.",
+  "9d85191847a818d5": ["En ", ["host"], ", abre Ajustes > Compartir y acceso y activa XA Connect."],
+  "ad75c20a1ab4f5e5": "Espera un minuto. XA Code lo reintenta solo.",
+  "42dd0f425990dd77": "Espera unos minutos. XA Code lo reintenta solo.",
   "e3f82d69d5f4af68": "Si sigue fallando, copia el diagnóstico e infórmalo.",
-  "22c061bbf746d551": [
+  "3e35fe1fa1cdf4b4": [
     "Asegúrate de que ",
     ["host"],
-    " está activo y de que T3 Code se está ejecutando en él."
+    " está activo y de que XA Code se está ejecutando en él."
   ],
   "39eb7a38b5f05efa": [
     "Una VPN o un nodo de salida de Tailscale en ",
     ["host"],
     " puede bloquear el túnel (puerto 7844). Desactívalo o permite el túnel."
   ],
-  "3819e28f9f4791d8": ["Abre o reinicia T3 Code en ", ["host"], "."],
+  "71252c9a3e4404d2": ["Abre o reinicia XA Code en ", ["host"], "."],
   "9bf7e48e6694d2cf": ["Asegúrate de que ", ["host"], " está activo y conectado."],
-  "66be29976146fa46": "Reinicia T3 Code en este dispositivo.",
+  "6c1770801c1267d8": "Reinicia XA Code en este dispositivo.",
   "a06bdd94d9a766d7": [
     "Si sigue fallando, quita ",
     ["host"],
     " de este dispositivo y vuelve a añadirlo."
   ],
-  "a300aff809415eee": "Cierra sesión en T3 Connect y vuelve a iniciarla.",
+  "4a319f769308c9fc": "Cierra sesión en XA Connect y vuelve a iniciarla.",
   "e074b845dd506894": "Comprueba la conexión a internet de este dispositivo.",
-  "886730f4461ac81a": "Una VPN, un firewall o un bloqueador de anuncios en este dispositivo puede bloquear T3 Connect.",
+  "666f12f7703f98ea": "Una VPN, un firewall o un bloqueador de anuncios en este dispositivo puede bloquear XA Connect.",
   "78e71c35396e1200": "Una VPN, un firewall o un filtro DNS en este dispositivo puede bloquear el túnel.",
   "1a91e028fcc66d25": "Prueba otra red o añade una ruta directa, como una dirección de Tailscale.",
-  "cfce15ec99663778": [
+  "f6920a46e3253932": [
     "El inicio de sesión de este dispositivo en ",
     ["host"],
-    " no concede el acceso necesario. Reintenta o cierra sesión en T3 Connect y vuelve a iniciar sesión."
+    " no concede el acceso necesario. Reintenta o cierra sesión en XA Connect y vuelve a iniciar sesión."
   ],
   "be9c037310085460": [
     "El inicio de sesión de este dispositivo en ",
@@ -2870,10 +2870,10 @@
     ["host"],
     " que incluya los permisos necesarios."
   ],
-  "a424fe10a4cfed9d": [
-    "T3 Code en ",
+  "eb931b3ea01c7e16": [
+    "XA Code en ",
     ["host"],
-    " no aceptó el inicio de sesión de este dispositivo. Reintenta o cierra sesión en T3 Connect y vuelve a iniciar sesión."
+    " no aceptó el inicio de sesión de este dispositivo. Reintenta o cierra sesión en XA Connect y vuelve a iniciar sesión."
   ],
   "a13e24621d73dee1": [
     "El inicio de sesión de este dispositivo en ",
@@ -2882,11 +2882,11 @@
     ["host"],
     "."
   ],
-  "af6e26f55b8534f4": ["Asegúrate de que T3 Code se está ejecutando en ", ["host"], "."],
+  "5ad271ccd69f73ac": ["Asegúrate de que XA Code se está ejecutando en ", ["host"], "."],
   "908211dc25baaa25": "Vuelve a intentarlo. Si sigue fallando, copia el diagnóstico.",
   "d794ec1b0592d85a": "Este dispositivo",
   "febd60fc49e52e52": ["Túnel de ", ["host"]],
-  "77cf0dd437e97fc8": ["T3 Code en ", ["host"]],
+  "3e802299ab0c1a06": ["XA Code en ", ["host"]],
   "19525502f7f9d83d": "Causa",
   "142615b813f083e3": "Estado HTTP",
   "5097e97ca9105f0b": "Intentos",
@@ -2900,8 +2900,8 @@
   "1a0b465bc6ae14a6": [["host"], " no respondió en ninguna de las rutas guardadas."],
   "f5ab5f07f6647836": ["El perfil de conexión ", ["connectionId"], " no está disponible."],
   "1b71a62f4551088c": ["La credencial de conexión ", ["connectionId"], " no está disponible."],
-  "14c3786a3f156c23": [
-    "Esta dirección ahora ejecuta otra instalación de T3 Code (",
+  "0ec0aa4c98b9520e": [
+    "Esta dirección ahora ejecuta otra instalación de XA Code (",
     ["actual"],
     ", no ",
     ["expected"],
@@ -2931,30 +2931,30 @@
     ],
     ")."
   ],
-  "c8b5aa11f271a13f": ["T3 Code en ", ["host"], " estaba demasiado ocupado para responder."],
+  "d9052fc4b6d49e4d": ["XA Code en ", ["host"], " estaba demasiado ocupado para responder."],
   "8abbb805af80b2a5": "Los datos de emparejamiento no son válidos.",
   "f0d1a3ad1f6a872f": [
     "Esa dirección lleva a ",
     ["host"],
     ", otra máquina. Añádela como un entorno propio."
   ],
-  "a00650204a67f954": "Solo se puede emparejar directamente una dirección que haya encontrado T3 Connect.",
+  "e4ab19448ef4d9f7": "Solo se puede emparejar directamente una dirección que haya encontrado XA Connect.",
   "3706b4712aa54731": "Conéctate a este entorno antes de emparejar directamente.",
-  "4d46008614db6682": "Conéctate a este entorno mediante T3 Connect antes de emparejar directamente.",
-  "19ec7f443ee94399": "Actualiza T3 Code en este entorno para emparejar directamente.",
+  "8a01b69aeb8c060d": "Conéctate a este entorno mediante XA Connect antes de emparejar directamente.",
+  "b41abcfd4ff24125": "Actualiza XA Code en este entorno para emparejar directamente.",
   "2f27f3ecb9bf8c15": ["El entorno no pudo emitir un código de emparejamiento: ", ["cause"]],
   "fdf05ae83a79abfe": "Este entorno ya no está guardado.",
   "515cd49a93147b17": "Este dispositivo no pudo firmar la solicitud de emparejamiento.",
-  "392aee0f679754d8": "Cerraste sesión en T3 Connect durante el emparejamiento.",
+  "00d519586e9823aa": "Cerraste sesión en XA Connect durante el emparejamiento.",
   "9e0bfb0117e752dd": "La URL del entorno no es válida.",
   "78b74c9039fcde9a": "Solo se pueden editar los entornos bearer guardados.",
   "3aebd53b885b54da": "La credencial bearer guardada no está disponible.",
-  "b621c5f18bf15dbe": [
-    "Actualiza T3 Code en ",
+  "bc6ed3fd9f7e6677": [
+    "Actualiza XA Code en ",
     ["host"],
     " manualmente; no puede actualizarse solo."
   ],
-  "eb5348123c451d7e": [["host"], " no volvió con una versión compatible de T3 Code."],
+  "060f92a539b0fec2": [["host"], " no volvió con una versión compatible de XA Code."],
   "967e098b5f1cd486": "Disponible",
   "7ca97056e5a14fad": "Sin conexión",
   "e5178e2feb17b236": "Conectando...",
@@ -3025,7 +3025,7 @@
   "4f334daae8d6f5fd": "Este navegador no puede recibir la transmisión WebRTC del dispositivo.",
   "f1b60a28c714227b": "Este navegador no puede decodificar la transmisión de Android (WebCodecs no disponible).",
   "65dacd78e64ee408": "Este navegador no puede decodificar la transmisión de este dispositivo (WebCodecs no disponible).",
-  "d3136d981487784d": "Puede que tu DNS o tu firewall estén bloqueando T3 Connect. Prueba con otra red, como otra Wi-Fi o datos móviles.",
+  "8c0f9b70c88acba0": "Puede que tu DNS o tu firewall estén bloqueando XA Connect. Prueba con otra red, como otra Wi-Fi o datos móviles.",
   "6fe2a1d2cdd2b639": "Puede que esté sobrecargado, en reposo o fuera de la red.",
   "94bf1f38fc8b649e": [["host"], " no confirmó el mensaje en 60 segundos."],
   "43f8b64a91308514": "URL de Git",
@@ -3062,9 +3062,9 @@
   "c0f95819f7b40c4a": "El relay rechazó la solicitud autenticada.",
   "d97bd3895f42af39": "El relay rechazó una prueba de vinculación de entorno caducada.",
   "ef1c3cc4ca798ef0": ["El relay rechazó la prueba de vinculación del entorno (", ["reason"], ")."],
-  "f1d9007e232392b0": "El relay no tiene ningún vínculo activo para este entorno. Si se dio de baja de T3 Connect, vuelve a vincularlo en esa máquina.",
-  "8589743dd6d95593": "El túnel de T3 Connect del entorno aún se está configurando.",
-  "7ce2293d65777d54": "Este entorno solo está vinculado para publicar la actividad de los agentes, así que no puede aceptar conexiones. En ese equipo, abre Ajustes > Compartir y acceso y activa T3 Connect.",
+  "6872d8995b2ac5fd": "El relay no tiene ningún vínculo activo para este entorno. Si se dio de baja de XA Connect, vuelve a vincularlo en esa máquina.",
+  "b71e3bce56d8b6c6": "El túnel de XA Connect del entorno aún se está configurando.",
+  "4736d34137b9ed8b": "Este entorno solo está vinculado para publicar la actividad de los agentes, así que no puede aceptar conexiones. En ese equipo, abre Ajustes > Compartir y acceso y activa XA Connect.",
   "0185144978496216": ["El relay rechazó la solicitud de conexión al entorno (", ["reason"], ")."],
   "7862e9408c2e2094": "El relay rechazó la solicitud de conexión al entorno.",
   "a7ae4d73f8f95762": ["El relay no pudo acceder al endpoint del entorno (", ["reason"], ")."],
@@ -3078,10 +3078,10 @@
     "."
   ],
   "0eb6b4d6d8d550e8": ["El relay no puede aprovisionar el endpoint gestionado (", ["reason"], ")."],
-  "9d908d3bc33e3492": [
+  "5382e7e8c29aa770": [
     "El relay rechazó el vínculo: esta cuenta ya tiene el máximo de ",
     ["maxTunnels"],
-    " túneles gestionados. Desvincula un entorno o vincula una cuenta de pago de T3 Chat en los ajustes de tu cuenta de T3 Connect en la web o en el escritorio. Pro sube el límite predeterminado a ",
+    " túneles gestionados. Desvincula un entorno o vincula una cuenta de pago de T3 Chat en los ajustes de tu cuenta de XA Connect en la web o en el escritorio. Pro sube el límite predeterminado a ",
     ["pro"],
     " y Premier a ",
     ["premier"],
@@ -3107,7 +3107,7 @@
   "95690dfe04bff138": ["El relay encontró un error interno (", ["reason"], ")."],
   "451052f59781a678": "Se agotó el tiempo de espera del relay antes de terminar la solicitud (HTTP 504). Vuelve a intentarlo en unos minutos. Si sigue fallando, copia el ID de traza cuando lo informes.",
   "cd1b7f7fe4209f60": ["El relay devolvió un HTTP ", ["status"], " inesperado."],
-  "9aaa21da01497d8d": "Estuvo sin conexión un tiempo, así que se eliminó su túnel de T3 Connect. Inicia T3 Code en ese equipo y actualízalo a la última versión para volver a conectar.",
+  "8c61b6cc14ce1899": "Estuvo sin conexión un tiempo, así que se eliminó su túnel de XA Connect. Inicia XA Code en ese equipo y actualízalo a la última versión para volver a conectar.",
   "2047a3b7ca77f365": "No se pudo cargar la clave de prueba DPoP del relay.",
   "9516251633488486": "Se agotó el tiempo del intercambio del token de acceso DPoP del relay.",
   "1860144bdea16f13": "Se agotó el tiempo al listar los entornos del relay.",
@@ -3167,15 +3167,15 @@
   "732a89aba392f0e2": "El relay concedió ámbitos inesperados al token de acceso DPoP.",
   "5f452876d6f22e93": "No se pudo crear la prueba DPoP del token del relay.",
   "5ccb5d6ac62fb4c4": "No se pudo crear la prueba DPoP de la solicitud al relay.",
-  "6901989f53524711": "No se pudo obtener el token de sesión de T3 Connect.",
-  "33a1468c910c1c59": "Se agotó el tiempo al obtener el token de sesión de T3 Connect.",
-  "8d8c6560ae7c6983": "El token de sesión de T3 Connect no está disponible.",
-  "5dcd1920bf4390e5": "Inicia sesión en T3 Connect antes de dar de baja un entorno.",
-  "90eecee7de5a621f": "Inicia sesión en T3 Connect antes de vincular T3 Chat.",
-  "165d0f587b040a74": "Inicia sesión en T3 Connect antes de desvincular T3 Chat.",
-  "92ec6fee3f2afee1": "Inicia sesión en T3 Connect antes de añadir o rechazar un equipo.",
-  "4ab74e5b04bcbbdb": "Inicia sesión en T3 Connect antes de cargar los datos del relay.",
-  "f50c2c167df8c59e": "No se pudieron cargar los datos de T3 Connect.",
+  "03260d070ccd10cd": "No se pudo obtener el token de sesión de XA Connect.",
+  "b4995a2bcabcf3bb": "Se agotó el tiempo al obtener el token de sesión de XA Connect.",
+  "7fbb65327dbb796b": "El token de sesión de XA Connect no está disponible.",
+  "80f3a3d841ad31ea": "Inicia sesión en XA Connect antes de dar de baja un entorno.",
+  "93274cf022ba0cb1": "Inicia sesión en XA Connect antes de vincular T3 Chat.",
+  "0ae60567e6e236aa": "Inicia sesión en XA Connect antes de desvincular T3 Chat.",
+  "d2a499c4eeef46d6": "Inicia sesión en XA Connect antes de añadir o rechazar un equipo.",
+  "3406c023221d5c50": "Inicia sesión en XA Connect antes de cargar los datos del relay.",
+  "4c5d86f4a67d69b8": "No se pudieron cargar los datos de XA Connect.",
   "3d04fa76db44a4c8": ["Esta conexión requiere ", ["scope"], "."],
   "849d98121b8e81c5": [["host"], " no está conectado."],
   "0521142bfed308ba": [
@@ -3230,7 +3230,7 @@
     ]
   ],
   "5906e2d9c2a37c35": ["'", ["name"], "' supera el límite de adjuntos de ", ["size"], "."],
-  "7a852a806bf97a90": "No se pudo llegar a ese entorno a través de T3 Connect con esta cuenta.",
+  "5dd05e0080f5c933": "No se pudo llegar a ese entorno a través de XA Connect con esta cuenta.",
   "2cab5cc58b8bf952": "No se han comprobado las versiones de las herramientas del dispositivo.",
   "faf9a54c3da0cfa0": "Device hub",
   "dd60f32ec278b01d": "Herramientas del agente",
@@ -3249,7 +3249,7 @@
   "805d4132c9755233": "No se han comprobado las versiones. Vuelve a conectar el host y comprueba las versiones.",
   "ee8f10f9673d9aa2": "Actualización pendiente. Las herramientas requeridas se instalarán automáticamente la próxima vez que se usen. El host necesita acceso a la red; no se usa una instalación anterior como alternativa.",
   "97ecf466ac79272d": "Las herramientas requeridas se instalan automáticamente cuando hacen falta. Comprobar las versiones no instala ni inicia nada.",
-  "6f99299bcc321604": "El servidor T3 de este entorno elige las versiones de las herramientas del dispositivo para sí mismo y sus hosts SSH. Actualiza ese servidor para recibir versiones más recientes; actualizar solo el navegador o la app móvil no actualiza un servidor remoto.",
+  "ad90d560f5f45dad": "El servidor XA de este entorno elige las versiones de las herramientas del dispositivo para sí mismo y sus hosts SSH. Actualiza ese servidor para recibir versiones más recientes; actualizar solo el navegador o la app móvil no actualiza un servidor remoto.",
   "eb6ece736b73c30b": "No hay ningún firmante DPoP disponible para autorizar la solicitud al entorno.",
   "1cc3606699b32265": "No se pudo crear la prueba de autorización de la solicitud al entorno.",
   "80f2e896f90df81a": "El entorno no está conectado.",
@@ -3505,14 +3505,14 @@
   "94e485621988ab44": ["Ruta: ", ["path"]],
   "ff56417bdb195448": ["Entorno: ", ["environment"]],
   "d4c2ae84e841347e": ["Esto quita ", ["count"], " entradas de proyecto agrupadas."],
-  "883dcb0264d65bf1": "Esos hilos y los hilos archivados se eliminan de T3 Code. Las sesiones del proveedor se conservan.",
-  "f8991a490732b907": "Los hilos archivados se eliminan de T3 Code. Las sesiones del proveedor se conservan.",
+  "9c5da6a4cc056ba7": "Esos hilos y los hilos archivados se eliminan de XA Code. Las sesiones del proveedor se conservan.",
+  "90eb6e66afb22c56": "Los hilos archivados se eliminan de XA Code. Las sesiones del proveedor se conservan.",
   "bebcd316dae945d9": "Esto solo quita las entradas del proyecto, no los archivos del disco.",
   "35dbd4fa0d95b57e": "Las demás entradas de este proyecto agrupado no se ven afectadas.",
   "0e54bead1984a4c7": "Esta acción no se puede deshacer.",
   "dfed99393c514126": "Esta sesión del entorno ha caducado. Actualiza la página o empareja este dispositivo de nuevo.",
   "e86e515f1ecc08b7": "Esta sesión del entorno fue revocada. Empareja este dispositivo de nuevo para restaurar el acceso.",
-  "fc2ffe5f298d89fa": "Esta sesión del entorno ya no es válida (invalid_credential). Actualiza la página o cierra y vuelve a abrir T3 Code.",
+  "090f1e62e130925c": "Esta sesión del entorno ya no es válida (invalid_credential). Actualiza la página o cierra y vuelve a abrir XA Code.",
   "f35ed412353e4761": "El entorno no respondió a la solicitud de la PR.",
   "fbd8f6c6e68baa18": "Se eliminó el entorno.",
   "d08ccb18ce9f350f": "La conexión HTTP del entorno no está lista.",
@@ -3766,7 +3766,7 @@
   "86fd5e56fce46f08": "Hook configurado",
   "983f531acc51c3c2": "¿Por qué se me pregunta esto?",
   "2f74dfe54d8347e3": "El acceso completo omite las aprobaciones, pero una regla de preguntar en los ajustes del propio agente coincide con esta acción, así que sigue preguntando. Quita o restringe esa regla para dejar de ver estas solicitudes.",
-  "ec72bcb7a2beb08b": "El acceso completo omite las aprobaciones, pero el agente sigue deteniéndose en algunas comprobaciones de seguridad propias que ningún ajuste puede omitir, como una eliminación cuya ruta no puede verificar. T3 Code no puede desactivarlas, así que revisa la solicitud y apruébala si es lo que esperas.",
+  "7c71f34ca4c7befb": "El acceso completo omite las aprobaciones, pero el agente sigue deteniéndose en algunas comprobaciones de seguridad propias que ningún ajuste puede omitir, como una eliminación cuya ruta no puede verificar. XA Code no puede desactivarlas, así que revisa la solicitud y apruébala si es lo que esperas.",
   "1c7d050a23500052": [
     [
       "count",
@@ -4555,87 +4555,87 @@
       }
     ]
   ],
-  "f07ed192005ff2e7": [
+  "1a4109af6c3fbafb": [
     [
       "status",
       "select",
       {
-        "completed": "Creó hilos de T3",
-        "declined": "Se rechazó crear hilos de T3",
-        "failed": "No se pudo crear hilos de T3",
-        "inProgress": "Creando hilos de T3",
-        "other": "Creando hilos de T3",
-        "stopped": "Se dejó de crear hilos de T3"
+        "completed": "Creó hilos de XA",
+        "declined": "Se rechazó crear hilos de XA",
+        "failed": "No se pudo crear hilos de XA",
+        "inProgress": "Creando hilos de XA",
+        "other": "Creando hilos de XA",
+        "stopped": "Se dejó de crear hilos de XA"
       }
     ]
   ],
-  "8cba2374c6af2325": [
+  "300649c47c10bc50": [
     [
       "status",
       "select",
       {
-        "completed": "Inició un hilo de T3",
-        "declined": "Se rechazó iniciar un hilo de T3",
-        "failed": "No se pudo iniciar un hilo de T3",
-        "inProgress": "Iniciando un hilo de T3",
-        "other": "Iniciando un hilo de T3",
-        "stopped": "Se dejó de iniciar un hilo de T3"
+        "completed": "Inició un hilo de XA",
+        "declined": "Se rechazó iniciar un hilo de XA",
+        "failed": "No se pudo iniciar un hilo de XA",
+        "inProgress": "Iniciando un hilo de XA",
+        "other": "Iniciando un hilo de XA",
+        "stopped": "Se dejó de iniciar un hilo de XA"
       }
     ]
   ],
-  "7143e444132a8d5a": [
+  "c5e6fc5ba3101cb5": [
     [
       "status",
       "select",
       {
-        "completed": "Listó hilos de T3",
-        "declined": "Se rechazó listar hilos de T3",
-        "failed": "No se pudo listar hilos de T3",
-        "inProgress": "Listando hilos de T3",
-        "other": "Listando hilos de T3",
-        "stopped": "Se dejó de listar hilos de T3"
+        "completed": "Listó hilos de XA",
+        "declined": "Se rechazó listar hilos de XA",
+        "failed": "No se pudo listar hilos de XA",
+        "inProgress": "Listando hilos de XA",
+        "other": "Listando hilos de XA",
+        "stopped": "Se dejó de listar hilos de XA"
       }
     ]
   ],
-  "9361a5a94ab1a281": [
+  "1019f1e5c9b4902e": [
     [
       "status",
       "select",
       {
-        "completed": "Leyó un hilo de T3",
-        "declined": "Se rechazó leer un hilo de T3",
-        "failed": "No se pudo leer un hilo de T3",
-        "inProgress": "Leyendo un hilo de T3",
-        "other": "Leyendo un hilo de T3",
-        "stopped": "Se dejó de leer un hilo de T3"
+        "completed": "Leyó un hilo de XA",
+        "declined": "Se rechazó leer un hilo de XA",
+        "failed": "No se pudo leer un hilo de XA",
+        "inProgress": "Leyendo un hilo de XA",
+        "other": "Leyendo un hilo de XA",
+        "stopped": "Se dejó de leer un hilo de XA"
       }
     ]
   ],
-  "6a0a61799496d235": [
+  "d08d091780df55c5": [
     [
       "status",
       "select",
       {
-        "completed": "Envió a un hilo de T3",
-        "declined": "Se rechazó enviar a un hilo de T3",
-        "failed": "No se pudo enviar a un hilo de T3",
-        "inProgress": "Enviando a un hilo de T3",
-        "other": "Enviando a un hilo de T3",
-        "stopped": "Se dejó de enviar a un hilo de T3"
+        "completed": "Envió a un hilo de XA",
+        "declined": "Se rechazó enviar a un hilo de XA",
+        "failed": "No se pudo enviar a un hilo de XA",
+        "inProgress": "Enviando a un hilo de XA",
+        "other": "Enviando a un hilo de XA",
+        "stopped": "Se dejó de enviar a un hilo de XA"
       }
     ]
   ],
-  "3632732db1ce1416": [
+  "ddbe0d959ebded1b": [
     [
       "status",
       "select",
       {
-        "completed": "Esperó a un hilo de T3",
-        "declined": "Se rechazó esperar a un hilo de T3",
-        "failed": "No se pudo esperar a un hilo de T3",
-        "inProgress": "Esperando a un hilo de T3",
-        "other": "Esperando a un hilo de T3",
-        "stopped": "Se dejó de esperar a un hilo de T3"
+        "completed": "Esperó a un hilo de XA",
+        "declined": "Se rechazó esperar a un hilo de XA",
+        "failed": "No se pudo esperar a un hilo de XA",
+        "inProgress": "Esperando a un hilo de XA",
+        "other": "Esperando a un hilo de XA",
+        "stopped": "Se dejó de esperar a un hilo de XA"
       }
     ]
   ],
@@ -4667,17 +4667,17 @@
       }
     ]
   ],
-  "0f51af35ebc9e0b0": [
+  "b57d383a6f4ae2d4": [
     [
       "status",
       "select",
       {
-        "completed": "Solicitó interrumpir un hilo de T3",
-        "declined": "Se rechazó interrumpir un hilo de T3",
-        "failed": "No se pudo interrumpir un hilo de T3",
-        "inProgress": "Interrumpiendo un hilo de T3",
-        "other": "Interrumpiendo un hilo de T3",
-        "stopped": "Se dejó de interrumpir un hilo de T3"
+        "completed": "Solicitó interrumpir un hilo de XA",
+        "declined": "Se rechazó interrumpir un hilo de XA",
+        "failed": "No se pudo interrumpir un hilo de XA",
+        "inProgress": "Interrumpiendo un hilo de XA",
+        "other": "Interrumpiendo un hilo de XA",
+        "stopped": "Se dejó de interrumpir un hilo de XA"
       }
     ]
   ],
@@ -5325,17 +5325,17 @@
       }
     ]
   ],
-  "8b317df13b514c87": [
+  "80ad911f74d30abb": [
     [
       "status",
       "select",
       {
-        "completed": "Actualizó los metadatos del hilo de T3",
-        "declined": "Se rechazó actualizar los metadatos del hilo de T3",
-        "failed": "No se pudo actualizar los metadatos del hilo de T3",
-        "inProgress": "Actualizando los metadatos del hilo de T3",
-        "other": "Actualizando los metadatos del hilo de T3",
-        "stopped": "Se dejó de actualizar los metadatos del hilo de T3"
+        "completed": "Actualizó los metadatos del hilo de XA",
+        "declined": "Se rechazó actualizar los metadatos del hilo de XA",
+        "failed": "No se pudo actualizar los metadatos del hilo de XA",
+        "inProgress": "Actualizando los metadatos del hilo de XA",
+        "other": "Actualizando los metadatos del hilo de XA",
+        "stopped": "Se dejó de actualizar los metadatos del hilo de XA"
       }
     ]
   ],
@@ -5799,9 +5799,9 @@
   "db5c97ba37b447fc": "Ver relay",
   "ab1791be94df42b5": "Inspeccionar la conectividad del relay gestionado.",
   "c4753af3e09f2b90": "Gestionar relay",
-  "33b60e0f1fb5dd0a": "Cambia las preferencias del relé o desvincula T3 Connect.",
+  "a4f231eaff285899": "Cambia las preferencias del relé o desvincula XA Connect.",
   "131302c65dab486f": "Configurar relé (administrador)",
-  "e1b7c11173f4c01a": "Configura o reemplaza T3 Connect, incluido el emisor de confianza de credenciales de emparejamiento.",
+  "5a05107c4c5637c2": "Configura o reemplaza XA Connect, incluido el emisor de confianza de credenciales de emparejamiento.",
   "b71c623f6b725126": "Conéctate a este entorno para ver los permisos de esta sesión.",
   "e15223b5e89cdd51": "Este entorno no aceptó tu sesión. Vuelve a conectar para intentarlo de nuevo.",
   "599f8a0035749616": "No se pudieron verificar tus permisos. Reintentando automáticamente.",
@@ -5828,19 +5828,19 @@
   "b6696b946a92478c": [["name"], " (configuración, al resolver)"],
   "28876a1af0f91aaf": [["name"], " (configuración)"],
   "88cabe9d3d76aa3c": [["name"], " (al resolver)"],
-  "1d532ae8b2574e59": [
+  "33c5228dbe996365": [
     "Este prompt tiene más de ",
     ["maxLength"],
-    " caracteres, así que T3 Code no lo abrió."
+    " caracteres, así que XA Code no lo abrió."
   ],
-  "6c259b0d84925fb1": "Este prompt solo tenía caracteres ocultos, así que puede ser malicioso. T3 Code no lo abrió.",
-  "5ce2e1997e265e92": "Este enlace apunta a una pull request que T3 Code no puede leer.",
+  "a702305f11a71b8c": "Este prompt solo tenía caracteres ocultos, así que puede ser malicioso. XA Code no lo abrió.",
+  "764f2f64e16d82e5": "Este enlace apunta a una pull request que XA Code no puede leer.",
   "7e2a2a42f64ae9aa": "Este enlace no tiene prompt.",
-  "a1c2c8fb58478ef7": "Este enlace apunta a un repositorio que T3 Code no puede leer.",
-  "f6dd82054d2c8b75": [
+  "5e5c1b4dd33242ba": "Este enlace apunta a un repositorio que XA Code no puede leer.",
+  "fe11da800f81fab3": [
     "Cuando te detengas, ",
     ["environment"],
-    " envía la grabación a OpenRouter. OpenRouter elige quién ejecuta tu modelo. T3 solicita retención de datos cero; tu cuenta de OpenRouter puede permitir la retención por seguridad."
+    " envía la grabación a OpenRouter. OpenRouter elige quién ejecuta tu modelo. XA solicita retención de datos cero; tu cuenta de OpenRouter puede permitir la retención por seguridad."
   ],
   "3dddfb8a85fbfab9": [
     "Cuando te detengas, ",
@@ -5885,15 +5885,15 @@
   "40c8e225eed10ca7": "Actualizar una tarea programada",
   "0e50139ae52e8574": "Eliminar una tarea programada",
   "426e688beafeafb5": "Pedir un secreto",
-  "65c6ae1b8c479bd9": "Crear hilos de T3",
-  "0bf893cf81f4d690": "Iniciar un hilo de T3",
-  "991645bf3b64de7e": "Listar hilos de T3",
-  "fd3ad10da61be23e": "Leer un hilo de T3",
-  "a4ec28193a956093": "Enviar a un hilo de T3",
-  "aff5dac41c1f2c66": "Esperar a un hilo de T3",
+  "7d83b696374c0af1": "Crear hilos de XA",
+  "42e7d7f5f93ade18": "Iniciar un hilo de XA",
+  "51e385387dca0ad7": "Listar hilos de XA",
+  "eede25d4816a697a": "Leer un hilo de XA",
+  "6c632ab4277f4998": "Enviar a un hilo de XA",
+  "06fe7e1113f2a3e7": "Esperar a un hilo de XA",
   "6c0f36e93d8e8707": "Detener un flujo de trabajo",
   "ad9eee7524568002": "Actualizar esperas en segundo plano",
-  "19b48fcc52328f1a": "Interrumpir un hilo de T3",
+  "5b14d8f7216e582d": "Interrumpir un hilo de XA",
   "c2df5bdda884d8bc": "Traspasar el hilo a un worktree de git",
   "d27ed5407327d529": "Obtener el estado del worktree del hilo",
   "fc504215ae399b8d": "Obtener el estado del navegador de vista previa",
@@ -5940,7 +5940,7 @@
   "b8f026420851a65e": "Buscar en el contenido de los hilos",
   "5f92fd5ae0997594": "Leer las transferencias de hilos",
   "51dba0dc3fafe4af": "Organizar un hilo",
-  "aabc7679b1936396": "Actualizar los metadatos del hilo de T3",
+  "ec75d6839086d8f4": "Actualizar los metadatos del hilo de XA",
   "bfe15d7f26aa7012": "Listar ramas del espacio de trabajo",
   "509b376752a0aaac": "Listar pestañas de vista previa",
   "289a225a6b746ff3": "Cerrar una pestaña de vista previa",
@@ -6317,7 +6317,7 @@
   "6d29eb163aa86dc7": ["Caduca en ", ["duration"]],
   "33097b99f6ffff3b": "El archivo no está disponible en este equipo.",
   "5e082ee6394012c0": "No se puede arrastrar el archivo",
-  "e053282fe38fdc95": "Las versiones no coinciden. Prueba a sincronizar el cliente y el servidor a la misma versión de T3 Code.",
+  "4dcbee050119f209": "Las versiones no coinciden. Prueba a sincronizar el cliente y el servidor a la misma versión de XA Code.",
   "5a9071da109c45cb": "Ese archivo de tema no es un JSON válido.",
   "891e0ec4c7b45484": "Tema de VS Code",
   "a7bcc4ed3e4e3383": "Ese tema de VS Code no tiene el color \"editor.background\", así que no hay nada a partir de lo que crear una paleta.",
@@ -6380,7 +6380,7 @@
     ["port"],
     " se ejecuta en otro equipo y el reenvío de puertos no está disponible para él ahora."
   ],
-  "fe1dd442722d35a9": "No se pudo leer el estado del vínculo con T3 Connect.",
+  "4bddf51b4d3aeb3b": "No se pudo leer el estado del vínculo con XA Connect.",
   "1bd3d2043eeca3bf": "No se pudo abrir el almacenamiento de claves DPoP.",
   "2921b05cd53a6a10": "No se pudo leer la clave DPoP.",
   "5794512fbf5eb6cb": "No se pudo escribir la clave DPoP.",
@@ -6392,8 +6392,8 @@
   "71ef516a6e88d519": "No se pudo cargar la clave de prueba DPoP.",
   "3f9563182b529c14": "No se pudo firmar la prueba DPoP.",
   "ff1dd4ea3170126c": "No se pudo comprobar la disponibilidad del cliente del relay.",
-  "a70625f38285bc8f": [
-    "T3 Code no puede instalar automáticamente el cliente del relay en ",
+  "ad0e82b5af9ede30": [
+    "XA Code no puede instalar automáticamente el cliente del relay en ",
     ["platform"],
     "-",
     ["arch"],
@@ -6414,8 +6414,8 @@
     "No se pudo leer el estado del vínculo del entorno con la nube: ",
     ["detail"]
   ],
-  "f99a177868fc0817": "No se pudo comprobar T3 Connect.",
-  "06a651fec1e45057": ["No se pudo comprobar T3 Connect: ", ["detail"]],
+  "83f74dc984cc5ba6": "No se pudo comprobar XA Connect.",
+  "bb285456cab8b233": ["No se pudo comprobar XA Connect: ", ["detail"]],
   "b2c710b504122c28": "No se pudieron actualizar las preferencias de nube del entorno.",
   "8a14edbbeff4ced8": [
     "No se pudieron actualizar las preferencias de nube del entorno: ",
@@ -6423,26 +6423,26 @@
   ],
   "fdbd1c065b321168": "No se pudo desvincular el entorno de la nube.",
   "c95c7a4b64686703": ["No se pudo desvincular el entorno de la nube: ", ["detail"]],
-  "df6ab8940d546eec": "Desconectado localmente, pero T3 Connect no confirmó que eliminó este entorno",
+  "ce171ac38f0e61b9": "Desconectado localmente, pero XA Connect no confirmó que eliminó este entorno",
   "49976d69bc531856": [["name"], " no está configurado."],
   "8644905e6409f91f": ["Falló ", ["url"]],
   "f8df23da823ee450": "No se pudo obtener la prueba de vinculación del entorno.",
   "0bb9f236205a2fd7": ["No se pudo obtener la prueba de vinculación del entorno: ", ["detail"]],
   "e2899c8054fbb173": "No se pudo configurar el acceso del entorno al relay.",
   "c378c8beacc25fb8": ["No se pudo configurar el acceso del entorno al relay: ", ["detail"]],
-  "e8ff40bafb2c5f3f": "Se agotó el tiempo de espera de T3 Connect. Vuelve a intentarlo.",
-  "a5caf3bdb8b7f889": "No se pudo acceder a T3 Connect. Comprueba tu red.",
-  "f8dffda1d3226be0": "T3 Connect no está disponible. Vuelve a intentarlo.",
-  "23b3f2a1a09d7f81": "No se pudo actualizar el acceso a T3 Connect.",
+  "cc5ea1a812c21c67": "Se agotó el tiempo de espera de XA Connect. Vuelve a intentarlo.",
+  "532ce8b62fcc1375": "No se pudo acceder an XA Connect. Comprueba tu red.",
+  "a1cd6a8917fc631d": "XA Connect no está disponible. Vuelve a intentarlo.",
+  "74e031eae97ede51": "No se pudo actualizar el acceso an XA Connect.",
   "385a9f8ad88f5675": [["message"], " ID de traza: ", ["traceId"]],
-  "ebd5f3f3d85b74f5": "No se pudo actualizar T3 Connect",
+  "28f4e995785c0a3e": "No se pudo actualizar XA Connect",
   "2ca15ba9ec14d00b": "Copiar ID de traza",
   "a5f88f29cfa6eec8": "Elige primero un entorno.",
-  "1bd57949b37ef271": "Esta conexión necesita permiso para ver y gestionar los ajustes de T3 Connect.",
-  "5bc460c4c96a778f": "Espera hasta que se puedan leer los ajustes actuales de T3 Connect.",
-  "835eef455a42162d": "Desconectado aquí, pero T3 Connect aún lo muestra. Quítalo en Cuenta.",
-  "05b23bfec4b2894d": "Inicia sesión en T3 Connect antes de activar esto.",
-  "36d30c17a8318d98": "Esta conexión necesita permiso para configurar el relé antes de configurar T3 Connect.",
+  "61093e2590d96cb6": "Esta conexión necesita permiso para ver y gestionar los ajustes de XA Connect.",
+  "2862ad9655bf3e54": "Espera hasta que se puedan leer los ajustes actuales de XA Connect.",
+  "80540bbd300ce332": "Desconectado aquí, pero XA Connect aún lo muestra. Quítalo en Cuenta.",
+  "fef26b6085d2b6e9": "Inicia sesión en XA Connect antes de activar esto.",
+  "a378e51ccfb22b54": "Esta conexión necesita permiso para configurar el relé antes de configurar XA Connect.",
   "4dab407e4b5bb516": "Elige una carpeta en la otra máquina.",
   "36ece9a6a959f73c": "No se pudo iniciar la clonación.",
   "26ae99e654c28a70": "Esta máquina",
@@ -6702,7 +6702,7 @@
   "a3bf0c85c10be78d": "Los chats laterales no pueden iniciar chats laterales.",
   "809d0e3585ae77f9": "Los hilos de subagentes no pueden iniciar chats laterales.",
   "2bf8fbd744403f7e": "Los chats laterales aún no están listos. Vuelve a intentarlo en un momento.",
-  "d8eefaa63f4e7c6d": "Actualiza el servidor de T3 Code de este entorno para usar chats laterales.",
+  "ec1e2a49d78e43a3": "Actualiza el servidor de XA Code de este entorno para usar chats laterales.",
   "04c97ae61f290b83": "Los chats laterales empiezan después del primer mensaje.",
   "48b6684ebd5e0190": "Disponible cuando el worktree del hilo esté configurado.",
   "f8abce94738017ae": "No se pudo compactar el contexto.",
@@ -6768,7 +6768,7 @@
   "7ad1ff3a368cfe88": "Nuevo hilo en...",
   "571ffaa4bc0b1432": "Nuevo hilo sin proyecto",
   "9a9813c9ac981d18": "Analizar un problema",
-  "e11e974339bb75ad": "Un agente investiga un problema de T3 Code y te ayuda a abrir una issue",
+  "f47a752a7e9e7876": "Un agente investiga un problema de XA Code y te ayuda a abrir una issue",
   "cfbdf75fdb0c8102": "Frontend personalizado",
   "3fe91fa543770231": "Configurar…",
   "a348c948219c6dbf": "Restaurar el frontend incluido",
@@ -6788,7 +6788,7 @@
   "5e80a98bcdfca4b7": "Abrir carpeta de WSL",
   "62b66356b58cb841": "Abrir pull requests",
   "6e63446be265174c": "Abrir issues",
-  "c239ef746faef305": "Usar T3 Code en otra app (MCP)",
+  "5dc5e77b18a4d004": "Usar XA Code en otra app (MCP)",
   "c4a57796810f295b": "Abrir flujos de trabajo",
   "cb786d50180baabf": "Abrir uso",
   "43bf8f748f083289": "Enfocar la siguiente área de trabajo",
@@ -7101,7 +7101,7 @@
   "2c7dd1701c1e4878": "El proveedor registró el contenido del archivo sin un diff.",
   "7af7238975f15a8f": "Cargando código...",
   "0b9f7b7a24d4faf3": ["Máquina, ", ["label"]],
-  "6d1ddb14a32cd331": "Entorno de T3 Code",
+  "2dc7439b86a32436": "Entorno de XA Code",
   "6f06b922ea9c03e7": "Máquina que no está en esta app",
   "ad68fc61081a248e": "VM en la nube",
   "4d1054ac404cc03d": "Linux/WSL",
@@ -7437,9 +7437,9 @@
   "809d74fd98dd8b0f": "Hacer checkout de la rama de funcionalidad y continuar",
   "cfb1a85746fe42a4": "Dando estrella…",
   "567b7f461cf778d0": "¡Gracias por la estrella!",
-  "db949852ac5b4c41": "Ayuda mucho a que T3 Code crezca.",
+  "ccbc8682b43c5bb1": "Ayuda mucho a que XA Code crezca.",
   "3c5be802ccc64b05": "Abrir GitHub",
-  "dd3a8796f47ecdb8": "¿Te gusta T3 Code?",
+  "706a99c198872b89": "¿Te gusta XA Code?",
   "99020a2649fd8ba8": "¡Danos una estrella en GitHub para que lo sepamos!",
   "0bd1b8f50cb4b363": "Dar estrella en GitHub",
   "a9c009ddc444e832": "Descartar",
@@ -7447,7 +7447,7 @@
   "ae659281075cedc6": "No hay ningún equipo conectado",
   "3ad17519c118edf8": "Vuelve a encenderlo o conecta otro equipo.",
   "1fa714c0c7855545": "Tus agentes se ejecutan en tu equipo.",
-  "5ba39b13f1bfe4f5": "Tus agentes se ejecutan en tu equipo. Inicia T3 Code allí primero.",
+  "305910e75fe2db42": "Tus agentes se ejecutan en tu equipo. Inicia XA Code allí primero.",
   "0e2f68b7c6915c72": "Abrir Entornos",
   "6b4bbecf3df324fa": "Reintentar inicio de sesión",
   "83be7aade7ff6360": "Sesión iniciada",
@@ -7795,7 +7795,7 @@
   "d71dae2d1974f886": ["Pulsa ", ["shortcut"], " otra vez para salir"],
   "95edd468c7119d8f": "No se pudo volver a abrir la vista",
   "158a785cabe10dda": "Panel de trabajo",
-  "bd64f274f3a7c225": "Las vistas previas del navegador solo están disponibles en la app de escritorio de T3 Code.",
+  "1cc3b8d5012641e6": "Las vistas previas del navegador solo están disponibles en la app de escritorio de XA Code.",
   "0391227db64b87f9": "Las terminales solo están disponibles desde un hilo de proyecto.",
   "102c7f0fb471514a": "Los archivos solo están disponibles cuando hay un proyecto abierto.",
   "f50dec606ae09c8d": "El diff solo está disponible para hilos del servidor en repositorios Git.",
@@ -7916,8 +7916,8 @@
   "a44c52a5872e5f6a": "No se pudo copiar el comando de actualización al portapapeles.",
   "d301890d58e8e79d": "La API del portapapeles no está disponible al copiar el comando de reinicio.",
   "2bf4d5fc40e2f0fa": "No se pudo copiar el comando de reinicio al portapapeles.",
-  "5212684812814585": [
-    "¿Actualizar las apps de escritorio de T3 Code en ",
+  "25e90c201c3bd0ce": [
+    "¿Actualizar las apps de escritorio de XA Code en ",
     ["servers"],
     "? Se cerrarán y se volverán a abrir en esas máquinas."
   ],
@@ -7939,8 +7939,8 @@
     "` usando el mismo subcomando y las mismas opciones. Esto no actualiza un comando t3 instalado."
   ],
   "bb3c0629dd10fa7b": "No se pudo copiar el comando de actualización",
-  "1b9a7ec8537ef018": [
-    "¿Actualizar la app de escritorio de T3 Code que ejecuta ",
+  "4a6ba4b3b9d9726a": [
+    "¿Actualizar la app de escritorio de XA Code que ejecuta ",
     ["serverLabel"],
     "? Se cerrará y se volverá a abrir en esa máquina."
   ],
@@ -8622,9 +8622,9 @@
   "d8b012879dd4aea8": ["Imagen adjunta, ", ["name"], ", ", ["size"]],
   "c8cd74c7315ff2e9": ["Contexto no disponible, ", ["label"]],
   "37f1cbba3275d771": "Esta instalación usa la arquitectura correcta.",
-  "0a9ab095e055f9f1": "Este Mac tiene Apple Silicon, pero T3 Code sigue ejecutando la versión para Intel con Rosetta. Descarga la actualización disponible para cambiar a la versión nativa para Apple Silicon.",
-  "f7fa423b8e364a86": "Este Mac tiene Apple Silicon, pero T3 Code sigue ejecutando la versión para Intel con Rosetta. Reinicia para instalar la versión para Apple Silicon descargada.",
-  "8f474b265b1c1c18": "Este Mac tiene Apple Silicon, pero T3 Code sigue ejecutando la versión para Intel con Rosetta. La próxima actualización de la app la sustituirá por la versión nativa para Apple Silicon.",
+  "2afb0afe46c25be1": "Este Mac tiene Apple Silicon, pero XA Code sigue ejecutando la versión para Intel con Rosetta. Descarga la actualización disponible para cambiar a la versión nativa para Apple Silicon.",
+  "e827cfc6c79a4401": "Este Mac tiene Apple Silicon, pero XA Code sigue ejecutando la versión para Intel con Rosetta. Reinicia para instalar la versión para Apple Silicon descargada.",
+  "e4efed7f54323e7c": "Este Mac tiene Apple Silicon, pero XA Code sigue ejecutando la versión para Intel con Rosetta. La próxima actualización de la app la sustituirá por la versión nativa para Apple Silicon.",
   "58403ab5a809153d": [
     "No se aplicó la actualización ",
     ["version"],
@@ -8653,12 +8653,12 @@
   "da7dbb06eb0521bc": "Actualizado",
   "1d45e88138b4a837": "Actualización lista para descargar",
   "f44a122983fb1952": "Actualización lista para instalar",
-  "3ac5c5f3a546423a": [
+  "f74b1a9249d162fc": [
     "¿Instalar la actualización ",
     ["version"],
-    " y reiniciar T3 Code?\n\nSe interrumpirán las tareas en curso. Asegúrate de estar listo antes de continuar."
+    " y reiniciar XA Code?\n\nSe interrumpirán las tareas en curso. Asegúrate de estar listo antes de continuar."
   ],
-  "3675d866837f3ca0": "¿Instalar la actualización y reiniciar T3 Code?\n\nSe interrumpirán las tareas en curso. Asegúrate de estar listo antes de continuar.",
+  "cac20ea3238538f2": "¿Instalar la actualización y reiniciar XA Code?\n\nSe interrumpirán las tareas en curso. Asegúrate de estar listo antes de continuar.",
   "592fa6b64e637926": "Las actualizaciones automáticas no están disponibles en esta compilación.",
   "21f3082feec7a4a3": "Actualizaciones no disponibles",
   "785d723afe13e35d": "Buscar actualizaciones",
@@ -8802,20 +8802,20 @@
     ["label"],
     ", otra máquina. Añádelo como un entorno propio."
   ],
-  "5931f5f876e1383d": [
+  "ca8df348ed22f2c1": [
     ["label"],
-    " ejecuta T3 Code ",
+    " ejecuta XA Code ",
     ["serverVersion"],
     ", pero este escritorio tiene la ",
     ["appVersion"],
-    ", y ese servidor no pudo aceptar su emparejamiento. Reinicia el servidor T3 en ",
+    ", y ese servidor no pudo aceptar su emparejamiento. Reinicia el servidor XA en ",
     ["label"],
     " para que ejecute la ",
     ["appVersion"],
     " y vuelve a intentarlo."
   ],
-  "c491de1edb2de01a": "Inicia sesión en T3 Connect para conectar este entorno.",
-  "1ffd2114f5398807": "La sesión de T3 Connect no está disponible.",
+  "0c1b0745ccb87bf7": "Inicia sesión en XA Connect para conectar este entorno.",
+  "9afbbbc0bd2fc322": "La sesión de XA Connect no está disponible.",
   "584160a2f4e6cbc8": ["No se pudo cargar la credencial principal del escritorio: ", ["cause"]],
   "a35015b99f6767d7": "Los entornos SSH solo están disponibles en la app de escritorio.",
   "56bf3393b6277ba5": ["No se pudo desconectar el entorno SSH: ", ["cause"]],
@@ -8986,7 +8986,7 @@
     ["error"],
     " Aparecerá en la barra lateral cuando este cliente se ponga al día."
   ],
-  "d2c9a067a5175e4c": "T3 Code no pudo añadir el proyecto.",
+  "ed5982d1707f866a": "XA Code no pudo añadir el proyecto.",
   "fb68ae7ea4686b5e": "Conecta el entorno seleccionado y vuelve a intentarlo.",
   "12c17fc60b42a941": ["Conecta ", ["environment"], " y vuelve a intentarlo."],
   "03a98c96b3759e56": [["title"], " en el entorno actual"],
@@ -9025,7 +9025,7 @@
     ["command"],
     " en una terminal de esa máquina en su lugar."
   ],
-  "540d71acaee1e158": "T3 Code no pudo abrir un hilo nuevo.",
+  "99c6ad3af5115a8e": "XA Code no pudo abrir un hilo nuevo.",
   "6e01e12de3f3f856": "Esta máquina no puede iniciar hilos sin un proyecto.",
   "2154e532c4f5d9e7": "Iniciando el análisis…",
   "d8110806b37e275e": "No se pudo crear el hilo",
@@ -9343,7 +9343,7 @@
     " para cambiar sus ajustes."
   ],
   "886648d451e3a22e": "La vista previa solo está en el escritorio",
-  "5941315e5a7107f4": "Abre T3 Code en la app de escritorio para usar la vista previa integrada.",
+  "001e3c119b68897e": "Abre XA Code en la app de escritorio para usar la vista previa integrada.",
   "ea57f4b5a0a6b25f": [
     [
       "mode",
@@ -9445,12 +9445,12 @@
   "47ab21883dc618d5": "Abre esta página en su propia ventana",
   "9da717fbc5b08a6d": "Por tu seguridad, los inicios de sesión de agentes no se pueden aprobar dentro de otro sitio.",
   "292e4d639a9c548c": "No se pudo cargar el inicio de sesión",
-  "a8a2b3f10923f3d5": "No se cargó el inicio de sesión de T3 Connect. Comprueba tu conexión y vuelve a intentarlo.",
+  "463cd6743d82b22b": "No se cargó el inicio de sesión de XA Connect. Comprueba tu conexión y vuelve a intentarlo.",
   "8083855caa76e0e9": "Inicio de sesión del agente",
-  "d932b7ebd3eaf0d5": "Conectando con T3 Connect",
+  "a762f68153dc6a32": "Conectando con XA Connect",
   "c676da8becd21c5a": "Un momento mientras se carga tu cuenta.",
   "d6c43dfe20214413": "Inicia sesión para aprobar",
-  "28febb238a1a8954": "Inicia sesión en T3 Connect con la cuenta a la que está vinculado este entorno.",
+  "91479c9e07d85532": "Inicia sesión en XA Connect con la cuenta a la que está vinculado este entorno.",
   "f1002e7e5d33605c": "Usar un código de inicio de sesión",
   "5913b58cf86d9b58": "Usar otra cuenta",
   "cbb0ab0547a749c5": "Solo lectura",
@@ -9537,8 +9537,8 @@
   ],
   "c54cc9c75db9dc58": "Aprueba solo un inicio de sesión que acabes de iniciar.",
   "e9f4b93c4ec30453": "Código de inicio de sesión",
-  "33194f3e1b80f838": [
-    "Obtén uno en Usar T3 Code en otra app (MCP), Ajustes → Compartir y acceso, o con",
+  "1fa5fd150fe113d3": [
+    "Obtén uno en Usar XA Code en otra app (MCP), Ajustes → Compartir y acceso, o con",
     " ",
     {
       "t": "code",
@@ -10309,13 +10309,13 @@
     }
   ],
   "247271111f0b1553": ["Iniciar sesión en ", ["server"]],
-  "6a8ce5846e51d3bd": ["Desactivar ", ["server"], " para los agentes en T3 Code"],
+  "a7b0127f4b44a3f5": ["Desactivar ", ["server"], " para los agentes en XA Code"],
   "44217ed844aab32e": ["No volver a pedir iniciar sesión en ", ["server"]],
   "f43fa890850a3e27": "Desactivado",
   "34866ffe6c166212": "Desactivar",
   "7833bb766b06f6d4": "No volver a preguntar",
   "03266c0790a8be16": ["Sesión iniciada en ", ["server"]],
-  "f52e87345a345e4a": [["server"], " necesita un inicio de sesión en T3 Code"],
+  "d833bd3d2de366a5": [["server"], " necesita un inicio de sesión en XA Code"],
   "40444c5493b45927": "El agente necesita este inicio de sesión para usar el servidor. Lo terminarás en tu navegador.",
   "8aecbd38f1facf71": "Aprueba el acceso en tu navegador. Después abrirá una página que puede no cargar: copia la dirección de esa página y pégala aquí.",
   "2281dc87b05d4a4c": "Iniciando sesión…",
@@ -10610,7 +10610,7 @@
   "0a390286be34ef82": "Guardando",
   "aa48b4d278b7fae5": "Editando en el cuadro de mensaje",
   "49414ffb9aed57ab": "Quitar de la cola",
-  "de5c52c3f47ff209": "Enviado por T3 Code",
+  "4ec1e032e16748ca": "Enviado por XA Code",
   "ded43a280aed9f20": "Abrir hilo",
   "7635dd64bbbe10ec": "Abrir automatización",
   "a5f0bcfda41e0b8c": "Reanudar lectura",
@@ -10624,9 +10624,9 @@
   "88e63f144acff25e": "Dejar de leer",
   "912fdb97fe4427d7": "Cancelar la generación de voz",
   "6f0e108a57a89d78": "Pull requests no disponibles",
-  "41a63028636d3638": "Actualiza el servidor de T3 Code de este entorno para explorar pull requests.",
+  "28f4681741921815": "Actualiza el servidor de XA Code de este entorno para explorar pull requests.",
   "9d4dd7d1d3c2c1bf": "Issues no disponibles",
-  "c9036646186708d6": "Actualiza el servidor de T3 Code de este entorno para explorar issues.",
+  "68a78b50dec3d971": "Actualiza el servidor de XA Code de este entorno para explorar issues.",
   "d11234c744676a1e": ["Mostrar ", ["label"]],
   "993dcd04611f9571": "Guardar de forma segura",
   "37369a29116b293b": "Volver a subagentes",
@@ -11373,7 +11373,7 @@
   "75cdbffdefbbae3a": "Modo Ultrafast activado",
   "79c3a186139f8c86": "Modo rápido activado",
   "a772b49a38a3db40": "¿Qué salió mal?",
-  "0cb5a221e9e13a4e": "Aquí el agente lee los registros y el código fuente de T3 Code, y pregunta antes de aplicar una corrección o publicar nada.",
+  "d4ed472ad0177837": "Aquí el agente lee los registros y el código fuente de XA Code, y pregunta antes de aplicar una corrección o publicar nada.",
   "b29e1856c4aab31f": "Esta máquina",
   "275a97b4af3c6482": "Copiar comando, para una terminal",
   "e7588632064e0364": "Copiado",
@@ -11921,7 +11921,7 @@
   "491887c4084c9d9a": "No se pudo desconectar el servidor",
   "edf6969e56e3b571": "No se pudo desconectar.",
   "bc57fdef2cf44507": ["Servidor ", ["environment"]],
-  "b83f5703f97a76a1": "servidor",
+  "8f1ffb2097590268": "servidor",
   "d64269d2c1506700": "Oculta los hilos de este servidor. Vuelve a activarlo en Entornos.",
   "b06850d51cab5711": [["environment"], " está esperando para aprobar este dispositivo"],
   "a6528cf818473317": [["environment"], " se está reconectando"],
@@ -11974,11 +11974,11 @@
   "5f22769ea6e0ca23": "Clientes móviles",
   "e3fdf96d0915cc82": "Dispositivos móviles que reciben notificaciones de tus entornos.",
   "fe4e834cd36123fe": "No hay clientes móviles",
-  "3260726e13a6882b": "Instala T3 Code en tu teléfono e inicia sesión en T3 Connect para recibir notificaciones push y Actividades en directo.",
+  "fc29a9bbc3251224": "Instala XA Code en tu teléfono e inicia sesión en XA Connect para recibir notificaciones push y Actividades en directo.",
   "de111af2fe5653a6": "No se pudieron cargar los clientes móviles",
-  "789f6d23627d33da": "Ajustes de T3 Connect",
-  "095fd3460c161958": "Ya no está en tu cuenta de T3 Connect.",
-  "fba00de8e861f8c1": "Ajustes de T3 Connect",
+  "f7f881fb9040d272": "Ajustes de XA Connect",
+  "d2ebeadc7adbe56c": "Ya no está en tu cuenta de XA Connect.",
+  "a9bc05d6c66f99b8": "Ajustes de XA Connect",
   "9bcc27e193d36027": [
     "¿Quitar ",
     {
@@ -11988,8 +11988,8 @@
     " de este dispositivo?"
   ],
   "e4881cc289fa945c": "Esto olvida aquí su emparejamiento, sus credenciales y sus hilos en caché.",
-  "eb464eca3db75e1b": [
-    "Sigue en tu cuenta de T3 Connect y conserva su plaza de host. Dalo de baja en",
+  "8c4249ea06bbcc8b": [
+    "Sigue en tu cuenta de XA Connect y conserva su plaza de host. Dalo de baja en",
     " ",
     {
       "i": 1,
@@ -11997,8 +11997,8 @@
     },
     " para liberarla."
   ],
-  "2addce828118b02b": [
-    "Esto no cambia tu cuenta de T3 Connect. Para darlo de baja allí, usa",
+  "216f1f0ea3d975a4": [
+    "Esto no cambia tu cuenta de XA Connect. Para darlo de baja allí, usa",
     " ",
     {
       "i": 1,
@@ -12007,8 +12007,8 @@
     "."
   ],
   "3bd17825c03a079e": "Quitar de este dispositivo",
-  "16a86ee8ddca9ea4": [
-    "Vincula una cuenta de pago de T3 Chat para tener más túneles de T3 Connect: hasta ",
+  "d8d2ffc217ff5e2b": [
+    "Vincula una cuenta de pago de T3 Chat para tener más túneles de XA Connect: hasta ",
     ["pro"],
     " con Pro y ",
     ["premier"],
@@ -12059,7 +12059,7 @@
     "para tener más túneles"
   ],
   "c62b030942233a2e": "No se pudo cargar el vínculo con T3 Chat",
-  "2b1386a3500f4e07": "Este servidor de T3 Connect no permite vincular T3 Chat.",
+  "8282e7130d37b6d1": "Este servidor de XA Connect no permite vincular T3 Chat.",
   "ac298836b1483a1a": [
     "Confirma en",
     " ",
@@ -12070,8 +12070,8 @@
     },
     " y selecciona Actualizar."
   ],
-  "cf09d31e268af127": "Reintentar T3 Connect",
-  "6fa695d3a822bb9e": "Iniciar sesión en T3 Connect",
+  "df4e3bd0ffac9994": "Reintentar XA Connect",
+  "39e489c9d6df36ae": "Iniciar sesión en XA Connect",
   "e6c774f715d65012": "Fecha de vinculación no disponible",
   "94faa9bf76c95da8": ["Vinculado el ", ["date"]],
   "d72c13c30407b66f": "Túnel gestionado",
@@ -12080,7 +12080,7 @@
   "531e92cd18322177": "Dando de baja…",
   "69ab232e17f6e4b2": "Dar de baja",
   "5edb5dd2581f34f0": "Servidor dado de baja",
-  "e9942aa9c39c7e16": "Se revocó el acceso a T3 Connect y ahora hay una plaza de host disponible.",
+  "2a0d6cccaf122e54": "Se revocó el acceso an XA Connect y ahora hay una plaza de host disponible.",
   "899d14ca4313cbfc": "No se pudo dar de baja el servidor.",
   "c99e8d1021a90ea8": "No se pudo dar de baja el servidor",
   "e8205a3b0f0edb04": "Entornos registrados en tu cuenta. Las conexiones de este dispositivo se gestionan en Ajustes.",
@@ -12094,25 +12094,25 @@
     },
     "» se quitará de esta cuenta."
   ],
-  "f5dfd8cd69fc27fd": "Se revocará el acceso a T3 Connect, se quitará cualquier túnel gestionado y quedará disponible una plaza de host. Las conexiones locales de tus dispositivos no cambian.",
+  "ef5b6e717841365d": "Se revocará el acceso an XA Connect, se quitará cualquier túnel gestionado y quedará disponible una plaza de host. Las conexiones locales de tus dispositivos no cambian.",
   "7364ee75aca1673d": "Mejora en T3 Chat",
-  "aba7671e39196e96": "No se pudieron cargar los entornos de T3 Connect",
+  "91f771fa25e28429": "No se pudieron cargar los entornos de XA Connect",
   "6e9c36110fff2893": "Cargando entornos…",
-  "9a436356fa2081b5": "No hay entornos de T3 Connect",
-  "a781423e2493c002": "Vincula un entorno desde sus ajustes locales para que esté disponible a través de T3 Connect.",
+  "8be19b2cadff0e52": "No hay entornos de XA Connect",
+  "a781423e2493c002": "Vincula un entorno desde sus ajustes locales para que esté disponible a través de XA Connect.",
   "48beca36dbecf6fa": "No se pudo iniciar la vinculación",
   "242daa80a976a113": "No se pudo desvincular T3 Chat",
-  "afae21a9147c094f": "Ruta de T3 Connect añadida",
+  "27771b28cd33fdba": "Ruta de XA Connect añadida",
   "3012aa4f77a3c1cb": "Entorno añadido",
-  "156c6b6e6375a621": [
+  "05a75ea47c13cbc1": [
     ["environment"],
-    " recurre a T3 Connect cuando no se puede acceder a sus otras rutas."
+    " recurre an XA Connect cuando no se puede acceder a sus otras rutas."
   ],
-  "a6a6f858f8f062a2": ["Conectando con ", ["environment"], " a través de T3 Connect."],
-  "a66adbf37d8ff53b": "No se pudo conectar el entorno de T3 Connect.",
+  "a931bbade4be7e3d": ["Conectando con ", ["environment"], " a través de XA Connect."],
+  "0be734ca314dd5a3": "No se pudo conectar el entorno de XA Connect.",
   "2b8428279389cdb2": "No se pudo conectar el entorno",
   "a96f5ab812199261": "Parece que no tienes conexión.",
-  "8085d385a04ac120": "Guardado sin T3 Connect",
+  "b449893dcbbaaf67": "Guardado sin XA Connect",
   "3f8d665962f5a2a4": "No añadido",
   "129078f5268de503": "Relay en línea",
   "05ef30f104d234b1": "Relay sin conexión",
@@ -12130,21 +12130,21 @@
   "44a4ac4b96c80f53": "Al enlace le falta su solicitud de autorización. Vuelve a ejecutar `t3 connect` en tu terminal y abre la URL que se acaba de imprimir.",
   "07f8d431b51259fc": "Autorización del navegador",
   "4875506ed308b0d1": "Conectando tu terminal",
-  "1bde34f41322fad2": "Redirigiendo para autorizar T3 Connect para tu CLI…",
-  "b46b0a7d4c171cdd": "Inicia sesión para seguir autorizando T3 Connect para tu CLI.",
+  "f75bd3590ede60fd": "Redirigiendo para autorizar XA Connect para tu CLI…",
+  "ed8ac971a2220ad7": "Inicia sesión para seguir autorizando XA Connect para tu CLI.",
   "b3a5fbbe45a4bf16": "Publicar",
   "08f25beb431e8577": "Conectar dispositivos",
-  "b0ad338a0a19ec63": "T3 Connect activado",
-  "550072068803281e": "Este entorno está disponible para tus otros dispositivos a través de T3 Connect.",
+  "c325e39d75967d7a": "XA Connect activado",
+  "2d4c6ec78d9e0c1d": "Este entorno está disponible para tus otros dispositivos a través de XA Connect.",
   "383fb443fa6bb964": "Este entorno publica la actividad de los agentes en tus clientes móviles.",
-  "0dfb79192e603a95": "Configurar T3 Connect",
+  "a571817c95caa713": "Configurar XA Connect",
   "087be4f220cd9c0d": "Activando…",
   "f60a8d6d329437a6": "Publicar este entorno",
-  "f2b1b2f5a90c10f5": "Haz que este entorno esté disponible para tus otros dispositivos a través de T3 Connect.",
+  "32e233b6b52e764f": "Haz que este entorno esté disponible para tus otros dispositivos a través de XA Connect.",
   "33a5b339776a29de": "Publicar la actividad de los agentes",
   "61b9f342dda10bd9": "Envía la actividad de este entorno a tus clientes móviles para recibir notificaciones push y Actividades en directo.",
   "597e777d938cc3f1": "Requerir aprobación para dispositivos nuevos",
-  "24cb12984b89efcc": "Los dispositivos que inician sesión en tu cuenta de T3 Connect esperan hasta que alguien ya conectado aquí los apruebe.",
+  "ace8ef5193487a04": "Los dispositivos que inician sesión en tu cuenta de XA Connect esperan hasta que alguien ya conectado aquí los apruebe.",
   "830c0d59f168e295": "Conecta tus dispositivos entre sí. Publica este entorno y conecta el resto, todo en un mismo lugar.",
   "caaf2ca5395728f5": "No volver a mostrar",
   "fb4516dffeebe159": "Terminado",
@@ -12153,7 +12153,7 @@
   "8b883c038d6b98a6": "No se pudo rechazar el equipo",
   "d87189f4efe88d9a": "Inténtalo de nuevo en un momento.",
   "cd54512f1e4f9f95": "Equipos que esperan unirse",
-  "d0f0ffdbc8828415": [
+  "3b341cb7979ad628": [
     "Informado: ",
     {
       "i": 1,
@@ -12164,7 +12164,7 @@
       "i": 2,
       "v": "v"
     },
-    ", T3 Code ",
+    ", XA Code ",
     {
       "i": 3,
       "v": "v"
@@ -12197,14 +12197,14 @@
   "cc1b93a186ef9ecd": "Validando el ejecutable",
   "3d8d39f959fa89d0": "Activando la instalación",
   "3b60fb128c3c1e17": "¿Instalar el cliente del relay?",
-  "cf6558acffa20924": "T3 Code está preparando este entorno para un acceso seguro a través de T3 Connect.",
-  "c9916e8ceda11dc2": "T3 Code necesita el cliente del relay para que este entorno esté disponible a través de T3 Connect.",
+  "a8c16134575a2ab6": "XA Code está preparando este entorno para un acceso seguro a través de XA Connect.",
+  "8d1f219fa399777b": "XA Code necesita el cliente del relay para que este entorno esté disponible a través de XA Connect.",
   "6ea64dac7a097177": [["step"], " de ", ["total"]],
   "8ad71d41ce8a808e": "Progreso de instalación del cliente del relay",
-  "2eadb8e0944eeee6": "Mantén T3 Code abierto mientras se instala el cliente del relay.",
+  "46485f8ec90a87ba": "Mantén XA Code abierto mientras se instala el cliente del relay.",
   "0932e0330e2f409d": "Cliente del relay gestionado",
-  "09e245b0d699fee4": [
-    "T3 Code descargará e instalará la versión",
+  "2cdc3a13ac494f56": [
+    "XA Code descargará e instalará la versión",
     " ",
     {
       "i": 1,
@@ -12229,7 +12229,7 @@
   ],
   "7fec460e56c58317": ["Mejora a T3 Chat Premier para tener hasta ", ["premier"], " túneles."],
   "72ed38b42795f9db": [["used"], " de ", ["limit"], " túneles en uso"],
-  "40dbbd6107c419b3": "Túneles de T3 Connect en uso",
+  "6225cdd88fcc53c4": "Túneles de XA Connect en uso",
   "be7772d0ebb06b2d": "Cámbiate a Tailscale o consigue más túneles vinculando tu suscripción de T3 Chat (¡lo sentimos!)",
   "a774184c3c531c9b": "Cámbiate a Tailscale o consigue más túneles mejorando tu suscripción de T3 Chat (¡lo sentimos!)",
   "a9a310f1ecb28055": "Cámbiate a Tailscale o da de baja un entorno que ya no uses (¡lo sentimos!)",
@@ -12256,7 +12256,7 @@
   "be40f211fbbc30c2": "Falló la solicitud de verificación SSH.",
   "525b4957642458df": "Esta solicitud de verificación SSH caducó. Vuelve a intentar conectarte.",
   "f76ea65218a25f9f": "Verificación SSH necesaria",
-  "cfbb06329c48922a": [
+  "7263c22e7050689e": [
     "Introduce la contraseña o el código de verificación que pide",
     " ",
     {
@@ -12267,7 +12267,7 @@
         "v": "v"
       }
     },
-    ". T3 Code pasa tu respuesta al proceso SSH local y la mantiene en memoria para reutilizarla con este host. T3 Code no la escribe en el disco."
+    ". XA Code pasa tu respuesta al proceso SSH local y la mantiene en memoria para reutilizarla con este host. XA Code no la escribe en el disco."
   ],
   "1c26f62937f27d39": "Las claves SSH pueden sustituir a una contraseña, pero tu servidor puede seguir pidiendo un código de verificación.",
   "542ef10ed251b050": "Se agotó el tiempo del comando de plegado.",
@@ -13178,7 +13178,7 @@
   "e97ae06dbdd1bb66": "Acceso",
   "11940688ec3a7047": "Conectar",
   "f5ccb1b5c018dcf4": "Conéctate primero a un entorno.",
-  "035b7343f23df8b2": "T3 Connect no está disponible en esta compilación.",
+  "db9bd8aa1cbec98c": "XA Connect no está disponible en esta compilación.",
   "3086b6040d9dca6a": "¿Qué puede hacer la app?",
   "b3ef59c48894e675": ["¿Qué puede hacer ", ["app"], "?"],
   "d3be0244005cb3ff": "Ejecuta comandos y edita archivos sin preguntar",
@@ -13188,24 +13188,24 @@
     "."
   ],
   "cf4ca2ac7999d102": ["Este dispositivo no puede conceder esto en ", ["environment"], "."],
-  "c93c25f45e6809ae": ["El T3 Connect de ", ["environment"], " no tiene conexión"],
-  "9a99e1e22d33fb41": ["No se puede comprobar T3 Connect en ", ["environment"]],
-  "e1c4765720caf75a": "Iniciar sesión en T3 Connect",
+  "e78a550d3a2cad71": ["El XA Connect de ", ["environment"], " no tiene conexión"],
+  "e586ac01aa6ee82f": ["No se puede comprobar XA Connect en ", ["environment"]],
+  "9c680a0df595e634": "Iniciar sesión en XA Connect",
   "4f22714726648d59": [
     "Las apps como Poke y Claude se ejecutan en la nube. Necesitan una dirección pública para acceder a ",
     ["environment"],
     "."
   ],
-  "411a35d2618dc960": [
-    "T3 Connect da esa dirección a ",
+  "9b9398710ad7821b": [
+    "XA Connect da esa dirección a ",
     ["environment"],
     ". Cada app sigue necesitando tu aprobación."
   ],
   "0433d09e488ada99": ["Conéctate primero a ", ["environment"], "."],
-  "dfeb121b3d5b58c6": ["Actualiza T3 Code en ", ["environment"]],
+  "b8751ae9784c56b1": ["Actualiza XA Code en ", ["environment"]],
   "77270e69fabec88c": ["Este dispositivo necesita el permiso Ver relay en ", ["environment"], "."],
   "a9698336bd4db2c3": ["Solución: ", ["fix"]],
-  "36416b5a3acb3ea3": ["Activa T3 Connect en ", ["environment"]],
+  "7b8aa9a43b43f41d": ["Activa XA Connect en ", ["environment"]],
   "764176096fdf8d5b": [
     ["environment"],
     " obtiene una dirección https pública, sin configurar el router."
@@ -13213,11 +13213,11 @@
   "8997cba2abc2b94f": "Solo las apps que apruebes pueden usarla. Puedes desactivarla en Ajustes.",
   "e0ba31a8b02bd1a8": "Activar",
   "92fb7ae87f357ba8": "Gestionar túneles",
-  "f035d15b725e7af5": "Cuando la app abra la página de inicio de sesión, elige lo que puede hacer y apruébalo con tu cuenta de T3 Connect.",
-  "815797a8ec35954c": [
+  "27c751a34dd362b1": "Cuando la app abra la página de inicio de sesión, elige lo que puede hacer y apruébalo con tu cuenta de XA Connect.",
+  "db1d318df7b17a3a": [
     "Cuando ",
     ["app"],
-    " abra la página de inicio de sesión, elige lo que puede hacer y apruébalo con tu cuenta de T3 Connect."
+    " abra la página de inicio de sesión, elige lo que puede hacer y apruébalo con tu cuenta de XA Connect."
   ],
   "c9891dc3d7c338f5": "URL",
   "1f2cb8dd96ddd135": "Mensaje",
@@ -13242,10 +13242,10 @@
   "a25aa3b0fd78e5ae": ["Copiar ", ["label"]],
   "af036929f69c9eca": ["Vinculado: ", ["environments"]],
   "9ec433045537acfc": "Volver a comprobar",
-  "88f60e3d23ebcdd8": "Comprobando T3 Connect…",
-  "5492129175e04f8d": "Tu cuenta de T3 Connect se quedó sin túneles.",
-  "303d2bfe3f92dfd1": [
-    "Reinicia T3 Code en ",
+  "27c814d8afe6b336": "Comprobando XA Connect…",
+  "960eb59f1b4ff046": "Tu cuenta de XA Connect se quedó sin túneles.",
+  "0f5a258abbf8dbfe": [
+    "Reinicia XA Code en ",
     {
       "i": 1,
       "v": "v"
@@ -13294,7 +13294,7 @@
   "aad799ddb3be5d22": "URL copiada",
   "066001599b487d19": ["Copiar el mensaje y abrir ", ["app"]],
   "f4b1dbf0f214c2f8": "Mensaje copiado",
-  "1049e069e412a33c": "No se pudo acceder a T3 Connect.",
+  "af8eb4b54becb3a4": "No se pudo acceder an XA Connect.",
   "78a3e2dfa09aa9e0": "Este contenido no está disponible. Prueba a volver a abrir la vista previa.",
   "8d312dd412580772": "Vuelve a conectarte a este entorno e inténtalo de nuevo.",
   "8a46b319e4725444": "No se pueden copiar imágenes. Usa una conexión segura del navegador o guarda la imagen.",
@@ -13342,12 +13342,12 @@
   "02b46c0369b573ca": "Iniciar sesión con una llave de acceso",
   "271368293f28803c": "Te damos la bienvenida",
   "47707c446d5d4f6b": "Omitir por ahora",
-  "edf393ff951b533a": "Te damos la bienvenida a T3 Code",
+  "6ddcf16dacc12b4e": "Te damos la bienvenida an XA Code",
   "f932a5c20cca3fa7": "Inicia sesión abajo para disfrutar de la mejor experiencia",
   "4c55f95d7bf70897": "No se pudieron leer los ajustes",
   "a88b5d1676f9a308": "Aún conectando",
   "a57764994115b134": "No se pudieron cargar tus ajustes guardados.",
-  "ea18b97c64846a15": "T3 Code no pudo confirmar este espacio de trabajo.",
+  "42e99c9aa3fa3978": "XA Code no pudo confirmar este espacio de trabajo.",
   "cc423ba542c74378": "Recargar",
   "148cf2b3cf1dc68a": "La API del portapapeles no está disponible al copiar el código de inicio de sesión.",
   "462408c0af7ee994": "No se pudo copiar el código de inicio de sesión al portapapeles.",
@@ -13499,9 +13499,9 @@
   ],
   "7f07dbeb56cf7789": ["No se pudieron volver a comprobar los proyectos. ", ["error"]],
   "37594e7aadec2c39": "Teléfono",
-  "a561dea696a57dbd": "App de T3 Code para iPhone y Android",
-  "d555ef79e7e50037": "Comprobar T3 Connect",
-  "13cf23e550bff7c3": "T3 Connect está activado, pero la app no puede acceder a este equipo.",
+  "bbb1dda35e1e05ae": "App de XA Code para iPhone y Android",
+  "6a2a2a5853cccb95": "Comprobar XA Connect",
+  "5fdd370be9868cff": "XA Connect está activado, pero la app no puede acceder a este equipo.",
   "2a87380f9cfca8b4": "Sesión iniciada. Comparte este equipo para que la app pueda acceder a él.",
   "cbd74fb932556cd7": "Revisa el comando y pulsa Enter para ejecutarlo.",
   "e0d076c5eb27f9e9": "No se pudo abrir la terminal de configuración.",
@@ -13557,8 +13557,8 @@
   ],
   "e91952ce5869d80c": "ahora",
   "216ab7514aea1d61": "Empezar sin agente",
-  "b089e0792d542bed": [
-    "T3 Code recopila datos de uso del producto seudonimizados para mejorar la app. Para desactivarlo, consulta la",
+  "06abab98cb1a36e2": [
+    "XA Code recopila datos de uso del producto seudonimizados para mejorar la app. Para desactivarlo, consulta la",
     " ",
     {
       "t": "a",
@@ -13590,8 +13590,8 @@
   "41c978af6006ea19": "Más agentes en el ACP Registry",
   "2e2db5059c528f47": "Explorar",
   "53d6f3510e1d2505": "Trae tus proyectos",
-  "01c6bbc1f4d6794d": [
-    "T3 Code puede leer tu historial de sesiones de ",
+  "bfdd4f4d374e86fb": [
+    "XA Code puede leer tu historial de sesiones de ",
     {
       "i": 1,
       "v": "v"
@@ -13615,12 +13615,12 @@
       "v": "v"
     }
   ],
-  "0070a15f6b693068": "Usa T3 Code en tu teléfono",
+  "f731210b3cc823f4": "Usa XA Code en tu teléfono",
   "37c66042ce1906da": "Escanéalo con tu teléfono para obtener la app.",
-  "1b4364ef89b07f35": "No se pudo comprobar T3 Connect.",
+  "4a9ae5831a6ac24b": "No se pudo comprobar XA Connect.",
   "7b10d40dd15938e5": "Tu teléfono puede acceder a este equipo. Inicia sesión en la app con la misma cuenta.",
-  "8330812e7b81f020": "T3 Connect está activado en este equipo. Inicia sesión en la app con la misma cuenta.",
-  "b625d6ba3be34a56": "Inicia sesión en T3 Connect aquí y luego en la app con la misma cuenta.",
+  "0f4c15e1dab89178": "XA Connect está activado en este equipo. Inicia sesión en la app con la misma cuenta.",
+  "8a6c2b2a33a95292": "Inicia sesión en XA Connect aquí y luego en la app con la misma cuenta.",
   "fc05a3512bf05489": "Comprobando…",
   "8ea6b18a95b11d41": [
     "Ejecuta",
@@ -13719,7 +13719,7 @@
   ],
   "ea8745cfdf25286d": "Borrar cookies",
   "2f7b5572591cd41e": "Borrar caché",
-  "08f60905277199d4": "La vista previa solo está disponible en la app de escritorio de T3 Code.",
+  "7ae101c43f337368": "La vista previa solo está disponible en la app de escritorio de XA Code.",
   "4c3c081c81a78125": "Vuelve a emparejar este cliente con acceso a la vista previa para controlar las vistas previas del navegador.",
   "62b5ae473fdf126c": ["Quitar ", ["url"], " del historial"],
   "88520f583bd9918c": "Ocultar detalles",
@@ -13789,7 +13789,7 @@
   "b0a1af4e89b4e8f3": "No se pudo capturar el elemento seleccionado",
   "41ac21fdaa637d6d": "La anotación se conservó sin la captura de pantalla.",
   "9549a160004549ab": "La página no se cargó. Seleccionar no está disponible hasta que se renderice",
-  "770d6036de8dbcb7": "Esta pestaña está abierta en la app de escritorio de T3 Code.",
+  "f7979fc70f27aca5": "Esta pestaña está abierta en la app de escritorio de XA Code.",
   "f106196e1bc1a00a": "No se puede separar la vista previa",
   "0e3e43dd1a4b9723": "Vista previa flotante del navegador",
   "8e68e7854bab1b9f": "Cerrar la vista previa separada",
@@ -13820,19 +13820,19 @@
   "38227f5b6b4c543f": "Abrir este prompt",
   "167cf684e9d85641": "Se abre como borrador. No se ejecuta nada hasta que pulses Enviar.",
   "7c0f0bd5e505a698": "Abrir este hilo",
-  "f66c1ed8d17e4dd5": "Se abre en T3 Code si estás conectado a la máquina en la que se ejecuta.",
+  "4142d6bcd0ee2514": "Se abre en XA Code si estás conectado a la máquina en la que se ejecuta.",
   "cbc73ea0c2e9b6cb": "Abre uno de tus hilos.",
   "368639f5fb5b6e49": ["Pull request ", ["pullRequest"]],
   "b70691c3397cbb6f": ["Repositorio ", ["repository"]],
   "cd186c9e57ca07aa": ["Modelo ", ["model"]],
-  "69ece49dd9a80d0f": [
+  "b62fd457c2d82c28": [
     [
       "count",
       "plural",
       {
-        "one": ["T3 Code quitó ", ["count"], " carácter oculto. Lee el prompt antes de enviarlo."],
+        "one": ["XA Code quitó ", ["count"], " carácter oculto. Lee el prompt antes de enviarlo."],
         "other": [
-          "T3 Code quitó ",
+          "XA Code quitó ",
           ["count"],
           " caracteres ocultos. Lee el prompt antes de enviarlo."
         ]
@@ -13843,7 +13843,7 @@
   "60abb7032bfcfda5": "Abrir en la app de escritorio",
   "74da45ffb53c3ab1": "Este prompt tenía caracteres ocultos; puede ser malicioso",
   "2053d7c11214c657": "Continuar aquí",
-  "5765f408ae142259": "Obtener T3 Code",
+  "311c90d7d4b4c5d3": "Obtener XA Code",
   "d2e48075c05360e5": "Recordar mi elección",
   "f3498c9e655a4498": [
     "El enlace pedía ",
@@ -13858,7 +13858,7 @@
     " no ofrece aquí, así que se usa su modelo predeterminado."
   ],
   "4b20f4873b1cf837": "Ninguna de tus máquinas puede iniciar ahora un hilo sin proyecto.",
-  "fb8af8e37b486a3b": "Esta máquina no puede clonar desde un enlace. Actualiza T3 Code en ella o clona el repositorio desde la paleta de comandos.",
+  "74094fad3d367c60": "Esta máquina no puede clonar desde un enlace. Actualiza XA Code en ella o clona el repositorio desde la paleta de comandos.",
   "d15324f768b3e25e": "La clonación empezó, pero su proyecto no apareció.",
   "59be9c259fa76f57": ["Clonando ", ["repository"]],
   "1fe57bd1a1dcff23": "Vuelve a abrir este enlace cuando termine la clonación.",
@@ -15515,7 +15515,7 @@
   "a29603c0eaad2794": "Busca pull requests, o label:bug",
   "15ee8bc75c1646fe": "Selecciona primero una pull request",
   "73b5306b70c02abc": "Cargando pull requests…",
-  "7b70b87449bbc2ac": "Actualiza tus servidores de T3 Code para explorar pull requests.",
+  "21737042fa6b0d14": "Actualiza tus servidores de XA Code para explorar pull requests.",
   "afacf4f25b6a2a2a": [["error"], " Se muestran las últimas pull requests cargadas."],
   "0dbb6316a2cd3f42": "Actualizando pull requests",
   "46980a32845968e2": "Cargando más",
@@ -15922,7 +15922,7 @@
   "20f3cb39c1f669d7": "No se pudo desactivar el proveedor ACP",
   "47d6ece51d3ebbb2": "No se pudo cerrar sesión en el agente ACP",
   "d625821545e3ae43": "Sesiones nativas",
-  "d92270ccb20ba9fd": "Reanuda las conversaciones del agente como hilos de T3.",
+  "670fd7cf8fc8128a": "Reanuda las conversaciones del agente como hilos de XA.",
   "e516960215bf709e": "Añade un proyecto antes de importar sesiones.",
   "8b3cdd5bc557db66": "Cerrando sesión",
   "5271f62a8c9e39ef": "Cerrar sesión",
@@ -15981,8 +15981,8 @@
   "b9ef8b708adba03c": "Usa la configuración SSH local, el agente y los túneles para el backend.",
   "e147ee6a5a38e6cd": "Host",
   "5e11277c0af743da": "Pega aquí una URL de emparejamiento completa para rellenar ambos campos automáticamente.",
-  "4573320c3e8ab4b7": "Esta máquina está en tu cuenta de T3 Connect. Úsala como ruta alternativa.",
-  "7a790e431eace2aa": "Añadir T3 Connect",
+  "1ecfd7d65dc4618b": "Esta máquina está en tu cuenta de XA Connect. Úsala como ruta alternativa.",
+  "71dee333a9ef75c7": "Añadir XA Connect",
   "5cb52026e1ff75f1": "Host o alias SSH",
   "41f365a84e96f8ec": "Cargando hosts…",
   "1c39480bc32ff60c": [
@@ -16302,8 +16302,8 @@
   "cd5e05a529847cb4": "No se pudo abrir Ajustes del Sistema. Vuelve a intentar Permitir.",
   "47fc369e9a4a7dd4": "Acceso total al disco",
   "a7d90441942c4c42": ["Leer las cookies de ", ["browser"], " para esta importación."],
-  "77251d338cdf52b3": "Sigue haciendo falta el acceso. Si acabas de permitirlo, cierra y vuelve a abrir T3 Code, y reintenta la importación.",
-  "21e392c4f60f319d": "Si el acceso no se actualiza después de permitirlo, cierra y vuelve a abrir T3 Code, y reintenta la importación.",
+  "fa67996a32a6ec47": "Sigue haciendo falta el acceso. Si acabas de permitirlo, cierra y vuelve a abrir XA Code, y reintenta la importación.",
+  "2792704da852f731": "Si el acceso no se actualiza después de permitirlo, cierra y vuelve a abrir XA Code, y reintenta la importación.",
   "e4955b221bd7c8ed": "Has alcanzado el límite de perfiles. Elige un perfil existente en el que importar.",
   "85ad4f28189b521f": "De",
   "d61bde17529b8cf1": "A",
@@ -16380,20 +16380,20 @@
     " está abierto, así que aún no se pueden leer sus cookies. Ciérralo y continúa."
   ],
   "33e46d95a6e43975": "Ya lo he cerrado",
-  "9623c035979e93f8": [
-    "Permite que T3 Code lea las cookies de ",
+  "9c3d43e32523f9ce": [
+    "Permite que XA Code lea las cookies de ",
     {
       "i": 1,
       "v": "v"
     }
   ],
-  "a3129436abe86cbd": [
+  "c4d478e2756081df": [
     "Para importar cookies de ",
     {
       "i": 1,
       "v": "v"
     },
-    ", T3 Code necesita acceso total al disco. Actívalo en Ajustes del Sistema y vuelve para terminar la importación. Puedes revocarlo de nuevo cuando termine la importación."
+    ", XA Code necesita acceso total al disco. Actívalo en Ajustes del Sistema y vuelve para terminar la importación. Puedes revocarlo de nuevo cuando termine la importación."
   ],
   "defcbc970d66a405": [
     "Importar de ",
@@ -16444,7 +16444,7 @@
   "23c1cb8450787fa4": "Preparando los cambios…",
   "e5303c69b96c06dc": "Revisar cambios",
   "c2ab637b0bf64772": "Conectando con tu escritorio…",
-  "a0b6b4d806b5ec1a": "Reinicia T3 Code para terminar de conectar tu atajo.",
+  "ee92f608307f4922": "Reinicia XA Code para terminar de conectar tu atajo.",
   "85474a0da7454f91": "Usa el archivo de ajustes de atajos de tu escritorio. Un --config personalizado o NIRI_CONFIG puede cambiar su ubicación.",
   "b62fb1454a000d47": "Usa el archivo de ajustes de atajos de tu escritorio. En Omarchy, usa tu propio archivo de bindings, no el predeterminado.",
   "1fea9b88e86bfcea": ["Copia de seguridad: ", ["path"]],
@@ -16458,10 +16458,10 @@
   "256a718904049152": "Atajo",
   "8e69f303e7e62311": "Pulsa tu atajo. Esc cancela.",
   "8ab8ef3dc5c9ccbe": "Solo se guardarán estos cambios. Guardaremos una copia de seguridad.",
-  "95e47bf4ef6fd9ca": "Permite que T3 Code lea los ajustes de tu escritorio. Revisarás aquí cualquier cambio antes de guardar.",
+  "0e25df7861e88df7": "Permite que XA Code lea los ajustes de tu escritorio. Revisarás aquí cualquier cambio antes de guardar.",
   "0f3ce8b38a3b806f": "Solución de problemas",
   "b472a7b2482b54bf": "Archivo de ajustes",
-  "09015c1f17899798": "T3 Code también lee los archivos incluidos por este archivo.",
+  "67b588f6b834c54b": "XA Code también lee los archivos incluidos por este archivo.",
   "527020f2ae8b43af": [
     "Vinculado a ",
     {
@@ -16474,8 +16474,8 @@
   "e1fcc4b74faaae02": "Quitar atajo…",
   "efa55bbb1d3aa45e": "Revisar cambios",
   "3e02b74615e20d82": "Configuración manual",
-  "5d5c589966c37d41": [
-    "Desactiva la captura en T3 Code para detenerla. Quita el atajo de ",
+  "ff5719cf204ff119": [
+    "Desactiva la captura en XA Code para detenerla. Quita el atajo de ",
     {
       "i": 1,
       "v": "v"
@@ -16491,7 +16491,7 @@
   "647aa17e2ff223b1": "Quitar conexión",
   "182883a609f139c2": "Continuar con ChatGPT",
   "6b9b6ebc5d641bc1": "Tu plan de ChatGPT está conectado",
-  "8eadb8b01f860f30": "El uso apto en T3 Code usa tu plan de ChatGPT. Gestiona tu uso compartido y los ajustes de créditos en ChatGPT.",
+  "d28732a8e6b03a44": "El uso apto en XA Code usa tu plan de ChatGPT. Gestiona tu uso compartido y los ajustes de créditos en ChatGPT.",
   "9fab133b45263f32": [
     {
       "i": 1,
@@ -16506,12 +16506,12 @@
   "e2965944edd98775": "No se pudo instalar t3",
   "53d25c6a8148e181": "No se pudo quitar t3",
   "c5e4d388ae5d901d": "No se pudo añadir t3 al PATH",
-  "c194e14b8355cfd1": [
+  "bdd011695ded7143": [
     "Otro t3 en ",
     ["path"],
-    " se ejecuta primero en una terminal nueva. Quítalo para usar el de T3 Code."
+    " se ejecuta primero en una terminal nueva. Quítalo para usar el de XA Code."
   ],
-  "003d296d65c98d09": "Ejecuta la CLI de T3 Code como `t3` desde cualquier terminal.",
+  "1180fbc02db90b7d": "Ejecuta la CLI de XA Code como `t3` desde cualquier terminal.",
   "497204e7b2dfae2d": ["Instalado en ", ["path"], ". Abre una terminal nueva para usarlo."],
   "08a21c563e58a6e1": [
     "Instalado en ",
@@ -16619,10 +16619,10 @@
   "73e395d4cb08ad28": "Instalando Codex.",
   "2d911c334e9f2a0d": "Comprobando Codex.",
   "cbbe7293960a5d6f": ["Usando tu Codex instalado · v", ["version"], "."],
-  "8ab39dcbb580141d": ["Gestionado por T3 Code · v", ["version"], "."],
+  "92fcc33d51e441d1": ["Gestionado por XA Code · v", ["version"], "."],
   "ce84e0c74d921247": "Usando tu Codex instalado.",
-  "971ac9e4c3a1fbad": "Gestionado por T3 Code.",
-  "76b43259ce12e1d7": "T3 Code descarga y gestiona Codex por ti.",
+  "fdbf865df10a6a6b": "Gestionado por XA Code.",
+  "726996351ef0c498": "XA Code descarga y gestiona Codex por ti.",
   "66f98835467ce801": "Terminando el inicio de sesión...",
   "222f13f4adfb81ed": ["Continúa como ", ["email"], " en OpenAI."],
   "ba40572040ee5f0f": "Termina de iniciar sesión en tu navegador.",
@@ -16642,7 +16642,7 @@
   "06356117a40f80ea": "Volver a conectar la cuenta",
   "564d9e9e3de4ea8d": "No se pudo leer el estado de la configuración de Codex. Vuelve a conectar e inténtalo de nuevo.",
   "9a12ec418f919ea5": "Ruta del binario",
-  "1e1898a41b16669f": "Seleccionado por T3 Code.",
+  "636eaf6223efeafa": "Seleccionado por XA Code.",
   "5154ad8f04662671": "Ruta del binario de Codex",
   "3dade534f028d632": "No se pudo leer la ruta del runtime",
   "9fe8ab688d5a67b8": "Ruta de CODEX_HOME",
@@ -16664,16 +16664,16 @@
     },
     "."
   ],
-  "631ca7968ee42f73": "Si el inicio de sesión no vuelve a T3 Code, pega la URL de la última página de localhost.",
+  "1c301acb9bb66997": "Si el inicio de sesión no vuelve an XA Code, pega la URL de la última página de localhost.",
   "90f46dbf8782cfde": "Conectar",
   "2c2103f711ffceb5": "Prueba a iniciar sesión en tu navegador",
   "f2400365e53495c3": "Otras formas de conectarse",
-  "90ad13e5c4703e22": "Usa T3 para escritorio para volver automáticamente",
+  "0f067cb75f90c798": "Usa XA para escritorio para volver automáticamente",
   "ee07cdc25d1562d0": "Actualizar Codex",
   "c4e68ca143d1cb28": "Cambiar de cuenta",
   "d356add77d113720": "Desconectar",
   "ad6392ce4488c5dc": "Usar la CLI existente",
-  "a7c971fa72a5be93": "Dispositivos de T3 Connect",
+  "ac078de9c92bf5c8": "Dispositivos de XA Connect",
   "9cadf972da80c2d7": ["¿Revocar ", ["name"], "?"],
   "495adccdce09ec07": "No se pudo revocar el dispositivo",
   "485d8d60c22f0aaa": [
@@ -16704,7 +16704,7 @@
       "v": "v"
     }
   ],
-  "220872060b083701": "Aún no se ha conectado ningún dispositivo a través de T3 Connect.",
+  "3d29e1c071c4b7be": "Aún no se ha conectado ningún dispositivo a través de XA Connect.",
   "4de11659532e840c": "Falló",
   "1bd6cbce8aeaade3": "Sin comprobar",
   "7c40c7c6662797ee": "La API del portapapeles no está disponible al copiar el diagnóstico de la conexión.",
@@ -16809,7 +16809,7 @@
   "4b3ae2362abf9fda": "Backend de WSL",
   "40054beb65cb31c5": "(predeterminada)",
   "d239ed7c6e542da6": "Solo WSL",
-  "b9afdfa7a2a0bdc8": "Ejecuta solo el backend de WSL. T3 Code se reinicia cuando esto cambia.",
+  "07a31d1a1956f992": "Ejecuta solo el backend de WSL. XA Code se reinicia cuando esto cambia.",
   "ba3bf51fa2a6ae22": "Ejecutar solo WSL",
   "6a8d63ab52d247dd": "Usa Tailscale Serve para exponer este backend mediante una URL HTTPS de MagicDNS.",
   "98d6a6eacdf5ff2b": "Activar HTTPS de Tailscale",
@@ -16838,8 +16838,8 @@
   "a353886ba6693ab7": "Clientes autorizados",
   "320abbac2c297ca3": "¿Activar el acceso a la red?",
   "e3f8e8aa11137a18": "¿Desactivar el acceso a la red?",
-  "3b8f7de77090e308": "Permite que tus otros dispositivos se conecten a T3 Code por la red. Empareja dispositivos para darles acceso. T3 Code se reiniciará.",
-  "c54e82dfb776c756": "Los dispositivos conectados por tu red local se desconectarán. Los túneles existentes, como T3 Connect o HTTPS de Tailscale, siguen funcionando. T3 Code se reiniciará.",
+  "cbc5cd210db06a7c": "Permite que tus otros dispositivos se conecten an XA Code por la red. Empareja dispositivos para darles acceso. XA Code se reiniciará.",
+  "9f0c2cf05a67e0f8": "Los dispositivos conectados por tu red local se desconectarán. Los túneles existentes, como XA Connect o HTTPS de Tailscale, siguen funcionando. XA Code se reiniciará.",
   "cbe80eca0e698d0a": "Reiniciar y activar",
   "2628614d596fcd69": "Reiniciar y desactivar",
   "a2d5eb6f5a1d67ea": "¿Desactivar WSL y volver a Windows?",
@@ -16848,12 +16848,12 @@
   "25514bc3306419ab": "Iniciar el backend de WSL",
   "05274816cd0b8669": "¿Ejecutar solo el backend de WSL?",
   "c3e67c8230a47a12": "¿Volver a activar el backend de Windows?",
-  "3cc29418bc44d000": "T3 Code se reiniciará con el backend de Windows. Los hilos y proyectos abiertos en WSL siguen a salvo dentro de la distro y vuelven a estar disponibles cuando reactives WSL.",
-  "fe18ba9e7509e759": "El backend de WSL se detendrá. Los hilos y proyectos abiertos en WSL siguen a salvo dentro de la distro, pero no estarán disponibles en T3 Code hasta que reactives WSL.",
-  "fbf7274fe7a1fbfe": "T3 Code reiniciará el backend de WSL en la nueva distro. Las sesiones que sigan en ejecución en la distro actual se interrumpirán.",
+  "e68ecb159c81e204": "XA Code se reiniciará con el backend de Windows. Los hilos y proyectos abiertos en WSL siguen a salvo dentro de la distro y vuelven a estar disponibles cuando reactives WSL.",
+  "e0a4970e0d419dd0": "El backend de WSL se detendrá. Los hilos y proyectos abiertos en WSL siguen a salvo dentro de la distro, pero no estarán disponibles en XA Code hasta que reactives WSL.",
+  "af714f1ca9d72505": "XA Code reiniciará el backend de WSL en la nueva distro. Las sesiones que sigan en ejecución en la distro actual se interrumpirán.",
   "bf5ef5a44a36a059": "¿Ejecutar el backend de WSL junto al de Windows, o detener el backend de Windows y usar solo WSL? Puedes cambiarlo más tarde desde Ajustes.",
-  "0255a98cce960cf6": "T3 Code se reiniciará e iniciará solo el backend de WSL. Tus proyectos del lado de Windows no estarán accesibles hasta que vuelvas a desactivar esto.",
-  "1014abcc6eb046f1": "T3 Code se reiniciará y volverá a levantar el backend de Windows junto a WSL.",
+  "591d1c5549735f87": "XA Code se reiniciará e iniciará solo el backend de WSL. Tus proyectos del lado de Windows no estarán accesibles hasta que vuelvas a desactivar esto.",
+  "9947a7e716eb9de7": "XA Code se reiniciará y volverá a levantar el backend de Windows junto a WSL.",
   "033c5775e5fb5b00": "Usar solo WSL",
   "c920939b5c6dd8af": "Ejecutar ambos backends",
   "81c78109f4ae0e38": "Cambiar a Windows",
@@ -16883,10 +16883,10 @@
   "5efa21c55ba2ac54": "Esta conexión puede crear enlaces de acceso, pero no puede ver los clientes autorizados.",
   "40335d08877bc746": "Aplicando…",
   "84fc63fcbcce915e": "¿Desactivar HTTPS de Tailscale?",
-  "ffc4349140138783": "T3 Code reiniciará el backend local sin Tailscale Serve.",
+  "cf260aa30a3f2b37": "XA Code reiniciará el backend local sin Tailscale Serve.",
   "336b538d6e55ed78": "Reiniciando…",
   "cd7ad8d91a063d09": "¿Configurar HTTPS de Tailscale?",
-  "fba4061567111460": "T3 Code reiniciará el backend local con Tailscale Serve activado y pedirá a Tailscale que redirija el tráfico HTTPS a este backend.",
+  "141f62c98cd899c6": "XA Code reiniciará el backend local con Tailscale Serve activado y pedirá a Tailscale que redirija el tráfico HTTPS a este backend.",
   "2a0148ea9068a814": "Puerto HTTPS",
   "7f4f2ba57d3d1c76": "Introduce un puerto del 1 al 65535.",
   "82af9c66caf2f40c": "Endpoint HTTPS",
@@ -16920,9 +16920,9 @@
   "60edca873aeab5aa": "Estas bases de datos aún ocupan el espacio liberado al limpiar el historial. Ejecuta el comando en cada máquina para recuperarlo. Reinicia el servicio en segundo plano. Si la app de escritorio aloja el entorno, ciérrala primero.",
   "63e94f9165c2d8be": [["amount"], " en ", ["environment"]],
   "5e566004b35a229c": ["Recuperando ", ["amount"], " en ", ["environment"]],
-  "b1212aaa86cd9e37": ["T3 Code se reinicia allí y vuelve en unos ", ["minutes"], " min."],
+  "504b0731b66abc4e": ["XA Code se reinicia allí y vuelve en unos ", ["minutes"], " min."],
   "891e6a0042a5823d": ["No se pudo recuperar espacio en ", ["environment"]],
-  "ef19ce3a31623053": ["Reinicia T3 Code allí. Estará sin conexión unos ", ["minutes"], " min."],
+  "10b9e897b03e65ed": ["Reinicia XA Code allí. Estará sin conexión unos ", ["minutes"], " min."],
   "127d03b4d22e1c7e": ["El último intento falló: ", ["reason"]],
   "2b083cdcf213ce2f": "Recuperar",
   "32441d85d8403ba4": "Copiar comando",
@@ -16939,8 +16939,8 @@
     },
     "?"
   ],
-  "40864ced7f2450e1": [
-    "T3 Code en ",
+  "3bba200013c3196c": [
+    "XA Code en ",
     {
       "i": 1,
       "v": "v"
@@ -17057,7 +17057,7 @@
   "e2ac02a6e1c73828": ["No se pudo enviar ", ["signal"], "."],
   "ce6972cd8f367f64": ["No se pudo enviar ", ["signal"]],
   "ffdd21efa04271ce": "El proceso ya terminó",
-  "9dc8e988e685158a": "El proceso no es hijo del servidor de T3. Puede que ya haya terminado.",
+  "6cb2ae45ede35337": "El proceso no es hijo del servidor de XA. Puede que ya haya terminado.",
   "ed33043f6024489c": "Conecta un entorno para ver el diagnóstico.",
   "09dcfad3da6317c4": "Comprobando el acceso al diagnóstico…",
   "3eb589386105b027": "Procesos activos",
@@ -17072,7 +17072,7 @@
   "d489f6ab9a0ef0cd": "Historial de recursos",
   "2f19f17367b3ab23": "Actualizar historial de recursos",
   "cb4cf9fd738f6d4d": "Tiempo de CPU",
-  "4721d7f4ca1f7953": "Tiempo de CPU activo aproximado del proceso raíz del servidor de T3 y sus descendientes en la ventana seleccionada. Solo aumenta mientras los procesos muestreados usan CPU, y las muestras antiguas salen a medida que avanza la ventana.",
+  "6fad5f77f91dd2d3": "Tiempo de CPU activo aproximado del proceso raíz del servidor de XA y sus descendientes en la ventana seleccionada. Solo aumenta mientras los procesos muestreados usan CPU, y las muestras antiguas salen a medida que avanza la ventana.",
   "683c45c1912cd9de": "Muestras",
   "c3b9d0afcb711282": "Muestras de procesos que el servidor guarda en memoria. El servidor solo toma muestras mientras el diagnóstico está abierto, y se reinician cuando el servidor se reinicia.",
   "6fc1033f8bf7f4ed": "Intervalo",
@@ -17194,9 +17194,9 @@
   "ead3fcfb887f845b": "Añadir ruta",
   "cc0b642bad761dcd": "En uso",
   "9270e2da9105b813": "Inicio de sesión rechazado",
-  "cae9a2562d292fb2": "Se elimina cuando cierras sesión en T3 Connect o cambias de cuenta.",
+  "8587fe131e4f0712": "Se elimina cuando cierras sesión en XA Connect o cambias de cuenta.",
   "191fa21f1cfda1ef": "El host rechazó el inicio de sesión de este dispositivo. Vuelve a emparejar esta dirección con Añadir ruta.",
-  "1ed563e1ec14a8ef": "Empareja esta dirección para que siga funcionando sin T3 Connect. El host muestra este dispositivo en Compartir y acceso.",
+  "9f2c7528a494adab": "Empareja esta dirección para que siga funcionando sin XA Connect. El host muestra este dispositivo en Compartir y acceso.",
   "7fb949a3145125c8": "Emparejando…",
   "621b9cb6cfa5b290": "Emparejar directamente",
   "219bc3612d646a01": "Quitar ruta",
@@ -17297,9 +17297,9 @@
       }
     ]
   ],
-  "63227b6956602b1e": [
+  "58c3d4e340f57e00": [
     ["label"],
-    ", en tu cuenta de T3 Connect, no añadida a esta app. ",
+    ", en tu cuenta de XA Connect, no añadida a esta app. ",
     ["status"]
   ],
   "386326d53cb75a3d": [["status"], ". Vínculos desconocidos"],
@@ -17549,9 +17549,9 @@
   "82af8a0e0d14fc69": "URL de búsqueda personalizada",
   "31d7676b713825e4": "Usa %s donde van los términos de búsqueda.",
   "a34a786b38317a5a": "Introduce una URL http o https que contenga %s. Hasta entonces, las búsquedas usan DuckDuckGo.",
-  "990d57f287b68a18": "Al hacer clic en un enlace de pull request se abre en T3 Code. Desactívalo para abrir los enlaces de pull requests como cualquier otro enlace, en tu host de git.",
-  "7db68e9926f245ec": "Restablecer abrir pull requests en T3 Code al valor predeterminado",
-  "90aa1603550454ad": "Abrir pull requests en T3 Code",
+  "10e47859487a0780": "Al hacer clic en un enlace de pull request se abre en XA Code. Desactívalo para abrir los enlaces de pull requests como cualquier otro enlace, en tu host de git.",
+  "82d642d597b601db": "Restablecer abrir pull requests en XA Code al valor predeterminado",
+  "b0d023efe5f4970e": "Abrir pull requests en XA Code",
   "62017ef7b25bf4cd": "Los ajustes de dispositivos no se guardaron en todos los entornos",
   "1fa14cc049b3d8bc": ["No se pudo actualizar ", ["environments"], "."],
   "b54d5742ca89d371": "Actualizar",
@@ -17773,7 +17773,7 @@
   "0d1271defa812dae": "Abrir keybindings.json",
   "ba861fd9cbf4595e": "Conecta un entorno para cambiar los atajos de teclado.",
   "d2579ef5c9a5da83": "Esta conexión puede ver los atajos de teclado, pero no cambiarlos.",
-  "64b7e0256ef5677d": "T3 Code aún no reconoce esta condición. Se puede guardar, pero puede que no coincida a menos que el runtime la proporcione.",
+  "5c428e7a5b08257a": "XA Code aún no reconoce esta condición. Se puede guardar, pero puede que no coincida a menos que el runtime la proporcione.",
   "be1f3ea0fa490562": "Si ambas condiciones pueden aplicarse, gana el atajo coincidente más reciente.",
   "bc73d7a0c9ccc021": "Corrige la expresión de arriba para seguir editando visualmente.",
   "7189314b73d9fe61": "Sin asignar",
@@ -17785,8 +17785,8 @@
   "67b629d0f2dcabdb": "Cuando lo pida",
   "7649181bd2173f19": "Automático",
   "a0027242afc82925": "Los agentes no envían comentarios al equipo de T3.",
-  "a5660eb857f3a3e2": "Cuando lo pides, los agentes te muestran un breve informe sobre T3 Code y lo envían al equipo de T3 si lo apruebas.",
-  "f3bab99c3035d8e4": "Los agentes también informan por su cuenta de los problemas que encuentran en T3 Code, como una herramienta de T3 que falla.",
+  "d3c5a2d715490c8f": "Cuando lo pides, los agentes te muestran un breve informe sobre XA Code y lo envían al equipo de T3 si lo apruebas.",
+  "ecbd71a966114ea6": "Los agentes también informan por su cuenta de los problemas que encuentran en XA Code, como una herramienta de XA que falla.",
   "9d32746c0e493ffb": "Beta",
   "305873990baf4738": "Agrupa los hilos de la barra lateral en carpetas de proyecto. Los hilos fijados quedan arriba, y Pospuestos y Resueltos quedan debajo de las carpetas.",
   "ccc1e5c173b087a2": "Barra lateral simple (agrupar por proyecto)",
@@ -17796,23 +17796,23 @@
   "6601877529f4e924": "Filas de carpeta en dos líneas",
   "3c308ae0ad70a2b1": "Haz clic derecho en un hilo para abrirlo en su propia ventana.",
   "d5955ff43dc976f4": "Ventanas emergentes de hilos",
-  "53d1365efb943e75": "Comparte un hilo con un invitado que lo ve en directo en un navegador y envía mensajes que tú apruebas. Inicia sesión en T3 Connect para usar enlaces de invitado.",
+  "b1e441b559949d58": "Comparte un hilo con un invitado que lo ve en directo en un navegador y envía mensajes que tú apruebas. Inicia sesión en XA Connect para usar enlaces de invitado.",
   "8d64869059ad6f90": "Enlaces de invitado",
-  "612cd1682e2c6ea7": "Ejecuta flujos de trabajo de varios pasos a partir de archivos en la carpeta workflows del directorio T3 de este servidor. Ábrelos desde la paleta de comandos. Mientras está desactivado, no se ejecuta nada de esa carpeta; las ejecuciones esperan hasta que se vuelva a activar.",
+  "23c9e7f058498922": "Ejecuta flujos de trabajo de varios pasos a partir de archivos en la carpeta workflows del directorio XA de este servidor. Ábrelos desde la paleta de comandos. Mientras está desactivado, no se ejecuta nada de esa carpeta; las ejecuciones esperan hasta que se vuelva a activar.",
   "b43641ed4dc3539a": "Flujos de trabajo",
   "1740c3938dd7faa9": "Cuántas ejecuciones omitidas conserva cada flujo de trabajo en su historial. Las ejecuciones omitidas más antiguas se eliminan; las que hicieron algo se conservan siempre.",
   "a8db80235fa5f820": "Restablecer las ejecuciones omitidas conservadas al valor predeterminado",
   "b02798098387a77e": "Ejecuciones omitidas conservadas",
   "bb45f1f3e73b1a88": "Mixto",
-  "4674823505f89562": "Los agentes acceden a los servidores MCP HTTP a través de T3 Code, que inicia sesión en ellos y mantiene la sesión fuera de la configuración del agente. Los servidores con sesión iniciada en otro lugar vuelven a iniciarla aquí. Los hilos abiertos cambian cuando su agente se reinicia.",
+  "2a8585edc7af4c9a": "Los agentes acceden a los servidores MCP HTTP a través de XA Code, que inicia sesión en ellos y mantiene la sesión fuera de la configuración del agente. Los servidores con sesión iniciada en otro lugar vuelven a iniciarla aquí. Los hilos abiertos cambian cuando su agente se reinicia.",
   "889c35cc22f62748": "Pasarela MCP",
   "a9a30551ce8c448f": "Hosts de dispositivos Simlock",
-  "852caba091be79ab": "En un Mac, clona los nuevos worktrees desde un checkout en caché en la carpeta de inicio de T3 en lugar de escribir cada archivo. Usa el checkout normal de Git cuando no puede. Al desactivarlo se elimina la caché.",
+  "7268a50a7ad9ea1e": "En un Mac, clona los nuevos worktrees desde un checkout en caché en la carpeta de inicio de XA en lugar de escribir cada archivo. Usa el checkout normal de Git cuando no puede. Al desactivarlo se elimina la caché.",
   "eaa192350a5a77de": "Checkout rápido de worktrees",
   "c883c4e2a030429c": "Las máquinas seleccionadas usan distintos modos de comentarios de agentes.",
   "81db114dcfa23e26": "Comentarios de agentes",
-  "ec7623deed751c05": [
-    "Comparte un hilo con un invitado que lo ve en directo en un navegador y envía mensajes que tú apruebas. Requiere T3 Connect: inicia sesión y vincula esta máquina en",
+  "e0ce2f03ab32d636": [
+    "Comparte un hilo con un invitado que lo ve en directo en un navegador y envía mensajes que tú apruebas. Requiere XA Connect: inicia sesión y vincula esta máquina en",
     " ",
     {
       "t": "Link",
@@ -17821,7 +17821,7 @@
     },
     ". Al desactivarlo se detienen todos los enlaces de invitado."
   ],
-  "ce6a3933a976ac7e": [
+  "ffd01a6cc6d3366c": [
     "Permite que el panel Dispositivo alquile simuladores y emuladores de tu propio",
     " ",
     {
@@ -17837,7 +17837,7 @@
       "i": 2,
       "c": "Dispositivos"
     },
-    ". Es una versión alfa que puede cambiar o fallar. T3 Code nunca instala Simlock."
+    ". Es una versión alfa que puede cambiar o fallar. XA Code nunca instala Simlock."
   ],
   "3836976622328d61": "Qué pueden hacer allí los agentes de aquí",
   "b20c269e7ad96f42": "Un agente nunca tiene allí más acceso que su propio modo aquí. Por debajo del acceso total, solo puede cambiar los hilos que inició este vínculo, no los hilos, proyectos ni ajustes propios de esa máquina.",
@@ -17932,7 +17932,7 @@
   "03860d65c4052ab5": "Comprobando qué máquinas ya están vinculadas…",
   "6ae265d3fb660da8": "No se pudieron cargar los entornos vinculados",
   "0b6c86f601844b68": "No hay entornos vinculados",
-  "d50466100b38d76a": "Vincula otra máquina que ejecute T3 Code, como un VPS, para que los agentes de aquí puedan iniciar y controlar hilos allí.",
+  "74d8f6c431274110": "Vincula otra máquina que ejecute XA Code, como un VPS, para que los agentes de aquí puedan iniciar y controlar hilos allí.",
   "193ef0f7d070bed2": [["via"], " no pudo obtener un código de emparejamiento de ", ["target"]],
   "bd3cdefd7c725f7f": "Introduce su dirección y un código de emparejamiento de esa máquina.",
   "0e731b3862330fb5": "No se pudo vincular el entorno",
@@ -17963,8 +17963,8 @@
     " también termina si responde."
   ],
   "0c2beb684fd0c722": [["label"], " no respondió"],
-  "17acf807aa38a29a": [
-    "Revoca \"T3 Code · …\" en Compartir y acceso de ",
+  "bc6a83de0bcc01e4": [
+    "Revoca \"XA Code · …\" en Compartir y acceso de ",
     ["label"],
     " para cerrar también la sesión allí."
   ],
@@ -17984,25 +17984,25 @@
   "0437f14dc850d81d": ["Preferencia de carga de ", ["environment"]],
   "a49a651079f9664d": "Los nuevos hilos de los proyectos compartidos empiezan en la máquina con más CPU y memoria libres, ponderado por la preferencia de cada máquina.",
   "eee9cceb562f819c": "No se pudo cambiar este ajuste.",
-  "d05c902c7595fac6": "Ejecuta agentes en este equipo. Desactívalo para usar T3 Code solo con entornos remotos.",
+  "bca4ecd5997d7a6e": "Ejecuta agentes en este equipo. Desactívalo para usar XA Code solo con entornos remotos.",
   "6dae9abc78e31699": "Desactivado. Los agentes solo se ejecutan en entornos remotos.",
   "c876a52d35e9bda6": "Entorno local",
   "98f22d2462790e6b": "¿Desactivar el entorno local?",
   "b0923967c1b81c03": "¿Activar el entorno local?",
-  "7df5338e0ff40aa1": "T3 Code se reiniciará sin ejecutar un servidor en este equipo. Se detendrán los agentes y terminales que se ejecuten aquí, y otros dispositivos ya no podrán conectarse a este equipo. Tus proyectos, el historial y los entornos remotos no se ven afectados.",
-  "e23483a27292247a": "T3 Code se reiniciará y volverá a ejecutar un servidor en este equipo.",
+  "d69b0984b21fde75": "XA Code se reiniciará sin ejecutar un servidor en este equipo. Se detendrán los agentes y terminales que se ejecuten aquí, y otros dispositivos ya no podrán conectarse a este equipo. Tus proyectos, el historial y los entornos remotos no se ven afectados.",
+  "cfac266983bc9248": "XA Code se reiniciará y volverá a ejecutar un servidor en este equipo.",
   "ad4c0dc7cb149010": "Reiniciar y desactivar",
   "6cf55bab5d92fa90": "Reiniciar y activar",
   "46d479d1b152442f": [["server"], " guardado"],
   "d4a54e392cc7b9aa": [["server"], " añadido"],
   "f59c4eab59b5c8dd": "Añadir un servidor MCP",
   "d3262164682ff1f5": ["Editar ", ["server"]],
-  "66436082d2f0231b": ["Añadir ", ["server"], " a T3 Code"],
-  "8c7e8e15a62e2dea": "Cómo lo alcanza T3 Code",
+  "d4b8c7e99ffde185": ["Añadir ", ["server"], " an XA Code"],
+  "f50d52eb850cb190": "Cómo lo alcanza XA Code",
   "b9c4c7d3dfe7987e": "Registro del cliente",
   "e97d4e7821636f8b": "Guardado. Escribe para reemplazarlo.",
   "29dd981bf838aad1": "Solo si el cliente tiene uno",
-  "a09e9567c6f08d66": ["T3 Code no conserva estos ajustes: ", ["settings"], "."],
+  "45ec1c70dd0a7024": ["XA Code no conserva estos ajustes: ", ["settings"], "."],
   "be21b2f58d2e4c60": "Nombre del encabezado",
   "1894118c5ac15892": "Nombre de la variable",
   "3bcdb4aa83c99ebf": "Valor",
@@ -18010,7 +18010,7 @@
   "9d81377ebcc1ad8c": ["Valor de ", ["name"]],
   "305dbd9eab931373": "Quitar encabezado",
   "a8f1086a51ee475d": "Quitar variable",
-  "6c0859dc1af3b156": "Todos los agentes lo reciben de T3 Code. La configuración propia del agente no cambia.",
+  "1a628cd81d618512": "Todos los agentes lo reciben de XA Code. La configuración propia del agente no cambia.",
   "c6441dec648218e1": "Todos los agentes de este entorno lo reciben.",
   "dc634d8a4725cea7": "URL",
   "4b38d6d240fa28ea": "Argumentos, uno por línea",
@@ -18030,15 +18030,15 @@
   "8bc4b2121710b2ea": "Registro del cliente",
   "5f35cdb6701a255d": "Automático",
   "503855211a14e0ae": "Manual",
-  "f119b08bc6441449": "Usa un cliente que registraste con el servidor, para servidores como los de Google que no permiten que T3 Code registre uno.",
-  "86e96d05466345ab": "T3 Code registra un cliente por sí mismo cuando el servidor inicia sesión con OAuth y lo permite.",
+  "a6cf64eb564ff20c": "Usa un cliente que registraste con el servidor, para servidores como los de Google que no permiten que XA Code registre uno.",
+  "65b171ee3d200b2c": "XA Code registra un cliente por sí mismo cuando el servidor inicia sesión con OAuth y lo permite.",
   "43c1f0f9ff920a00": "ID de cliente",
   "c684ff9c409fc8c0": "Secreto de cliente",
   "2645be659a9140fb": "Emisor, si no es el del servidor",
   "7cdd2d273988c65d": "Endpoint de token, si no está en la dirección del emisor",
   "ef9d2fa913e924e7": "Este servidor MCP ya no existe.",
   "27b44316eab62b46": "Añadir servidor",
-  "47ad995f980033f7": "T3 Code ya tiene un servidor con este nombre.",
+  "0c9127d1594e89d5": "XA Code ya tiene un servidor con este nombre.",
   "d5ae1220fef464ca": "Usa letras minúsculas, dígitos, - y _, empezando por una letra.",
   "b8f689eb90bde889": "Escribe el comando que inicia el servidor.",
   "5997d8db800cf069": "Escribe la URL del servidor.",
@@ -18086,13 +18086,13 @@
   "111dbc8f88feacff": "Ningún idioma coincide.",
   "003aa9115365f752": "Ordenar por",
   "736406a96ddadcd8": "Solo descargados",
-  "3f2d35c74165d3fb": [
+  "70a8d7896daa3635": [
     "No recomendamos gestionar varias cuentas de ",
     {
       "i": 1,
       "v": "v"
     },
-    " en T3 Code.",
+    " en XA Code.",
     " ",
     {
       "t": "a",
@@ -18100,7 +18100,7 @@
       "c": "Más información"
     }
   ],
-  "b98758fde5f1896b": "Alertas del sistema cuando un hilo termina, falla o necesita una respuesta o aprobación. Se aplica a este dispositivo mientras T3 Code está abierto.",
+  "364f86cdfb60886e": "Alertas del sistema cuando un hilo termina, falla o necesita una respuesta o aprobación. Se aplica a este dispositivo mientras XA Code está abierto.",
   "8f3543ce0f2efc8f": "Las notificaciones requieren un navegador compatible con HTTPS, o la app de escritorio. Solo sonido sigue disponible.",
   "ef17f1556922239b": "Las notificaciones no están disponibles en este navegador. Solo sonido sigue disponible.",
   "9ee6f063bf6f5ed6": "Permite las notificaciones en los ajustes del navegador o del sistema y vuelve a elegir esta opción. Solo sonido sigue disponible.",
@@ -18568,7 +18568,7 @@
   "49c842ce00271970": "Ruta al binario de la CLI de Kiro.",
   "8c50f508a32ef536": "Ruta al binario de Muse Code en este entorno. Inicia sesión con muse login en ese host.",
   "55c5e772a15a272b": "Ruta al binario de OpenCode.",
-  "a52641d13d0ce376": "Déjalo en blanco para que T3 Code inicie el servidor cuando haga falta.",
+  "35e4896abbccaea9": "Déjalo en blanco para que XA Code inicie el servidor cuando haga falta.",
   "85ed7d87f9d82e97": "Se guarda por separado en el host.",
   "05100e67460b0231": "Ruta al binario del agente de programación Pi.",
   "0cd1d572e8d4d0de": "Argumentos de CLI adicionales que se pasan a pi --mode rpc al iniciar la sesión.",
@@ -18616,7 +18616,7 @@
   "e466d65f3252de93": ["No se pudo actualizar ", ["provider"]],
   "f3d22b20bb1626fd": "No se pudo iniciar el comando de actualización del proveedor.",
   "bf8dc75bfb03ff52": "No se pudo actualizar la instancia del proveedor",
-  "1e152e52e1854268": "Este entorno no admite este ajuste. Actualiza T3 Code en él.",
+  "21cff77b2d69c019": "Este entorno no admite este ajuste. Actualiza XA Code en él.",
   "169deb753849aaea": ["¿Quitar la instancia del proveedor ", ["provider"], "?"],
   "c7cbf68c5346e288": "No se pudo eliminar la instancia del proveedor",
   "e2b388715f77b641": "Proveedor eliminado, pero quedan archivos gestionados",
@@ -18814,7 +18814,7 @@
   "a7ed9f047a895afc": "Omitir bloques de código al leer",
   "c4bc14284dfb850e": "Vista previa",
   "327315889483ee44": "Reproduce una muestra breve con el proveedor de voz seleccionado.",
-  "184c28e16922152d": "Esto es T3 Code. La respuesta de tu agente está lista para leerse en voz alta.",
+  "9efef703781c9e36": "Esto es XA Code. La respuesta de tu agente está lista para leerse en voz alta.",
   "95be9183d2878d55": "Detener la vista previa",
   "92d17671e6a4dff8": "Reproducir vista previa",
   "41713934f94f2521": [
@@ -18860,7 +18860,7 @@
   "172bd168010e1783": "Ningún modelo de voz coincide.",
   "15cf1e5f6faf65ee": "Ninguna voz coincide.",
   "add9fe899cdbb545": "Conéctate a este entorno para cambiarle el nombre.",
-  "b628f596e7e9e45d": "Actualiza T3 Code en este entorno para cambiarle el nombre.",
+  "e02ebd049757e4fe": "Actualiza XA Code en este entorno para cambiarle el nombre.",
   "d9b307729a2ddeaf": "Nombre del equipo",
   "7a5b4572ef7aeae7": "Cambiar nombre del entorno",
   "5316e9d9a5da0eb9": [["value"], " s"],
@@ -18885,7 +18885,7 @@
   "400a0f9306c4cf67": "Renderizador",
   "c087e1da0dc9378b": "Utilidad de Electron",
   "3cbac41eddac50a5": "Monitor",
-  "82d18b1120d49c38": "Proceso de T3",
+  "c83b535a78363488": "Proceso de XA",
   "addc78bb457301d6": "Bytes de almacenamiento",
   "dbcb24b060cb8669": "Bytes lógicos",
   "002cdca641ce0cb6": "Todos los bytes de E/S",
@@ -19019,7 +19019,7 @@
   "cd6fd6913adfa373": "Recuento",
   "4d05417a58dd4fc2": "Aún no se ha registrado E/S instrumentada de la aplicación.",
   "ca04162de1fbce83": "Actualizar instantánea de telemetría",
-  "2b067fba95e3312b": "Huella del sistema de T3",
+  "290f1f7e9375dece": "Huella del sistema de XA",
   "68adbf70a881158a": "Contadores nativos en vivo del servidor, los proveedores, las terminales, los procesos de escritorio y el propio monitor.",
   "d8aa38c63052c605": "Reintentar monitor",
   "1486685f8451aff4": "Estado del host",
@@ -19036,8 +19036,8 @@
     }
   ],
   "e3f32bcf2e8f7f4e": "Bytes lógicos por operación",
-  "1f9cf5bf4b81c465": "Los contadores nativos identifican qué proceso lee o escribe. Estos contadores de nivel de aplicación identifican operaciones conocidas de T3 para poder relacionar los picos de procesos con rutas concretas de persistencia y registro.",
-  "e3349eb2353ee27c": "La aprobación de nuevos dispositivos está desactivada, así que un dispositivo revocado con sesión iniciada en tu cuenta de T3 Connect puede volver a conectarse por sí solo.",
+  "c40d13de751f90db": "Los contadores nativos identifican qué proceso lee o escribe. Estos contadores de nivel de aplicación identifican operaciones conocidas de XA para poder relacionar los picos de procesos con rutas concretas de persistencia y registro.",
+  "c438383d28fbb174": "La aprobación de nuevos dispositivos está desactivada, así que un dispositivo revocado con sesión iniciada en tu cuenta de XA Connect puede volver a conectarse por sí solo.",
   "080160002915c666": "Requerir aprobación para dispositivos nuevos",
   "73dd0f86f5363431": "El dispositivo tiene que aprobarse aquí antes de poder volver a conectarse.",
   "7df42b68a7c35187": ["Reconectando: ", ["error"]],
@@ -19062,7 +19062,7 @@
       }
     ]
   ],
-  "356a351409aa54b5": ["servidor ", ["label"]],
+  "4eea3ad626622062": ["servidor ", ["label"]],
   "7c16da895b8f6c2a": "Actualizar",
   "36fe056f9e13d36f": ["Desfijar ", ["label"]],
   "b71568956ab7ff02": ["Fijar ", ["label"]],
@@ -19077,45 +19077,45 @@
     "Túnel conectado. Dale esta URL a un agente alojado, como ChatGPT: ",
     ["url"]
   ],
-  "eda6494582f84615": [
-    "T3 Connect no está disponible ahora. Un agente alojado podrá usar esta URL cuando se recupere el túnel: ",
+  "458b9428ce74a259": [
+    "XA Connect no está disponible ahora. Un agente alojado podrá usar esta URL cuando se recupere el túnel: ",
     ["url"]
   ],
   "1172f362d3063199": ["Dale esta URL a un agente alojado, como ChatGPT: ", ["url"]],
   "f43cde9caafdd870": ["Dale esta URL a un agente que se ejecute en esta máquina: ", ["url"]],
   "b1c1013f48732aec": ["Dale esta URL a un agente que pueda acceder a este entorno: ", ["url"]],
-  "b8f44a763ace96d3": "Activar T3 Connect",
-  "fc5549cab6822df0": "Tu sesión no tiene permiso para gestionar el acceso a T3 Connect.",
-  "9b086ada248a0cfa": "T3 Connect vinculado",
-  "74d6d38817869b6c": "Túnel de T3 Connect desactivado",
-  "7ef07a30b9120e57": "T3 Connect desvinculado",
-  "9ce3c5d5f38998ec": "Este entorno está disponible a través de T3 Connect.",
+  "a6f46358182ae370": "Activar XA Connect",
+  "167c13c87d4ea249": "Tu sesión no tiene permiso para gestionar el acceso an XA Connect.",
+  "2f38957db0b14e4f": "XA Connect vinculado",
+  "b6adcf8697b93d2d": "Túnel de XA Connect desactivado",
+  "6688f752b35e3845": "XA Connect desvinculado",
+  "66077baf9a0c621a": "Este entorno está disponible a través de XA Connect.",
   "5fe066e3511629ad": "Se quitó el túnel gestionado. La publicación de la actividad de agentes sigue activada.",
-  "6268eb400821094a": "Este entorno ya no está disponible a través de T3 Connect.",
+  "443e13f44138495e": "Este entorno ya no está disponible a través de XA Connect.",
   "5039c51daa949346": "Actividad de agentes activada",
   "bb7518996f4e5b4a": "Actividad de agentes desactivada",
   "1dd3bbf9648270cd": "Este entorno dejará de publicar la actividad de agentes.",
   "9e1e1979787e6e67": "Webhooks retenidos sin conexión",
   "2cab47bc07d1607d": "Los webhooks ya no se retienen",
-  "f871334ad1caf132": "T3 Connect guarda las solicitudes de webhook hasta 24 horas mientras este entorno está sin conexión.",
+  "d02d3b2eee0043f9": "XA Connect guarda las solicitudes de webhook hasta 24 horas mientras este entorno está sin conexión.",
   "286fdd2dd3d73246": "Las solicitudes a un entorno sin conexión ahora fallan. Lo que ya esté retenido se sigue entregando.",
-  "edb54d5ea6d50d9e": "Inicia sesión para que este entorno esté disponible en tus otros dispositivos a través de T3 Connect.",
-  "4f96b56e5ee2e4dc": "Este entorno se quitó de T3 Connect. Actívalo para volver a vincularlo.",
-  "ab9e1df2e5b6ad0b": "T3 Connect está activado, pero otros dispositivos no pueden llegar a este entorno.",
-  "62af7bbbac72b205": "T3 Connect está activado. Aún no se ha comprobado la accesibilidad.",
-  "fecead165d17a845": "T3 Connect no está sincronizado. Este entorno solo está vinculado para publicar la actividad de agentes, así que otros dispositivos no pueden conectarse. Activa T3 Connect para repararlo.",
-  "96c9afd98d0a44c0": "Este entorno se quitó de T3 Connect. Ejecuta `t3 connect link` en el host para volver a vincularlo.",
-  "a34cfac991ecd766": "Ejecuta `t3 connect link` en el host y después reinicia T3 Code allí.",
+  "fb661b96972c9db8": "Inicia sesión para que este entorno esté disponible en tus otros dispositivos a través de XA Connect.",
+  "9030c53a5b37b9ea": "Este entorno se quitó de XA Connect. Actívalo para volver a vincularlo.",
+  "5d134df3252966a5": "XA Connect está activado, pero otros dispositivos no pueden llegar a este entorno.",
+  "0642e7e37335acc4": "XA Connect está activado. Aún no se ha comprobado la accesibilidad.",
+  "ae6977bbc203615b": "XA Connect no está sincronizado. Este entorno solo está vinculado para publicar la actividad de agentes, así que otros dispositivos no pueden conectarse. Activa XA Connect para repararlo.",
+  "dd48b2f2524a06a1": "Este entorno se quitó de XA Connect. Ejecuta `t3 connect link` en el host para volver a vincularlo.",
+  "36ef6ecb5d41e45e": "Ejecuta `t3 connect link` en el host y después reinicia XA Code allí.",
   "6e2e0ba1e1976ebf": "Inicia sesión para enviar la actividad a las notificaciones móviles y a las Actividades en directo.",
-  "ca17332d83eb1bd3": "Envía la actividad a las notificaciones móviles y a las Actividades en directo sin T3 Connect.",
+  "87a6dbfb811fd5b7": "Envía la actividad a las notificaciones móviles y a las Actividades en directo sin XA Connect.",
   "d7034d415686736e": "Publicar la actividad de agentes en los clientes móviles",
-  "27a7289166eacd48": "Guarda las solicitudes de webhook hasta 24 horas mientras este entorno está sin conexión y después las entrega. Desactivado: T3 Connect solo reenvía las solicitudes y no guarda nada.",
+  "4f835b33aad0fbb9": "Guarda las solicitudes de webhook hasta 24 horas mientras este entorno está sin conexión y después las entrega. Desactivado: XA Connect solo reenvía las solicitudes y no guarda nada.",
   "5f669fd5872b89f4": "Retener las solicitudes de webhook mientras este entorno está sin conexión",
-  "3d1d92c9a884cd2a": "Exigir aprobación para nuevos dispositivos de T3 Connect",
+  "17966ba58d6ccfda": "Exigir aprobación para nuevos dispositivos de XA Connect",
   "3bcb3fc1a1c35db7": "Tu sesión no tiene permiso para gestionar el acceso.",
-  "02e1b594e2acb6ed": "T3 Connect",
+  "1c32eaea21d5945a": "XA Connect",
   "74e07ef595e2da40": "Para editar estos ajustes, empareja esta conexión con los permisos Ver relay y Gestionar relay.",
-  "381a8aa201ad37bb": "Haz clic en «Añadir entorno» para emparejar otro entorno, o conecta uno desde T3 Connect.",
+  "ea90ab49556acb62": "Haz clic en «Añadir entorno» para emparejar otro entorno, o conecta uno desde XA Connect.",
   "65bd4de1da736b95": "Haz clic en «Añadir entorno» para emparejar otro entorno.",
   "579a261154e2db62": "Copiar URL de MCP",
   "4a1e6124e121d54f": "Copiar ID de traza",
@@ -19228,7 +19228,7 @@
   "4f24fa4f183c947d": "Intervalo no válido",
   "20ff7cde5d7004c3": "Introduce un intervalo de al menos un minuto.",
   "5e234c337a1af33b": "Una vez no está disponible aquí",
-  "5c0fceefa6b12b2c": "Este entorno ejecuta una versión antigua de T3 Code. Actualízalo para programar una tarea única o elige otra programación.",
+  "aa32e8ea9d054918": "Este entorno ejecuta una versión antigua de XA Code. Actualízalo para programar una tarea única o elige otra programación.",
   "99799e968e7056d2": "Se requiere la ruta del checkout",
   "cab08d42617e77cc": "Introduce la ruta del checkout donde ejecutar.",
   "e9cb2528597b7ea5": "No se pudo guardar la tarea programada",
@@ -19376,8 +19376,8 @@
   "64f4418aeb64d5dc": "Añade una cuenta de 1Password y elígela como origen de una variable de proveedor.",
   "89f807b5e63060fe": "Alternar visibilidad de la cuenta",
   "c65abbd37077ac5b": ["Proveedor no compatible (", ["kind"], ")"],
-  "4894cdf29cd39a41": [
-    "Actualiza T3 Code en ",
+  "b57763322ee7cd64": [
+    "Actualiza XA Code en ",
     {
       "i": 1,
       "v": "v"
@@ -19716,9 +19716,9 @@
   ],
   "f21837892a7c1322": "Consulta tus agentes, importa proyectos y configura tu teléfono.",
   "4caaafb5bd6e5556": "Legal",
-  "3f03f3e80b3c8c28": "Cómo tratamos tus datos, incluidos los datos de uso del producto seudonimizados que recopila T3 Code.",
+  "851646489b72cc35": "Cómo tratamos tus datos, incluidos los datos de uso del producto seudonimizados que recopila XA Code.",
   "839480a750be0623": ["Cómo tratamos tus datos. ", ["telemetryOff"]],
-  "54519fa37a8ba2b2": "Avisos de las dependencias, recursos y herramientas opcionales que usa T3 Code.",
+  "ce981678fa6b236a": "Avisos de las dependencias, recursos y herramientas opcionales que usa XA Code.",
   "e39a57514be028e9": "Revisar",
   "7c0512387c3a42ea": "Estable",
   "3476687eaa175b32": "Nightly",
@@ -20082,7 +20082,7 @@
   "7c4ba57761477cff": "No se pudo permitir la captura de texto de apps",
   "f39eb68f8fe1edc6": "No se pudo comprobar este atajo.",
   "33de3826e1268c6a": "Pulsa tu atajo. Esc cancela.",
-  "fe5dae7423558ddf": ["T3 Code ya usa esto para \"", ["command"], "\"."],
+  "1db7be740924a81d": ["XA Code ya usa esto para \"", ["command"], "\"."],
   "eb34ce091b425e55": "Comprobando el atajo…",
   "8babdbdd84de9c84": "Listo para guardar.",
   "3f6cbae9912730a2": "Prueba un atajo como Ctrl+Shift+2.",
@@ -20121,7 +20121,7 @@
   "2d192f49e02b8859": "Acceso",
   "17c269657b2c23a1": "Atajo",
   "1815b62081d354ef": "Instala la extensión",
-  "61012ca3fada17ac": "La extensión de GNOME de T3 Code te permite capturar otras ventanas y traerlas a tu borrador. Cierra sesión una vez tras instalarla.",
+  "5e8b9964f0311f5c": "La extensión de GNOME de XA Code te permite capturar otras ventanas y traerlas a tu borrador. Cierra sesión una vez tras instalarla.",
   "08a52827eb121ee5": "Extensión instalada",
   "82803d4b15897dd5": "Guarda tu trabajo y luego cierra sesión y vuelve a iniciarla. Tu configuración te estará esperando aquí.",
   "7fa9827113b721e0": "Actualiza la extensión",
@@ -20129,13 +20129,13 @@
   "c0b46f14d6e28750": "Permite las extensiones de GNOME",
   "18d968335ebca0e2": "Abre Extensiones de GNOME, activa las extensiones y vuelve a comprobarlo.",
   "9f3f07294dea7d56": "Activa la extensión",
-  "d68983a388835743": "Activa T3 Code SnapShots para empezar a capturar ventanas.",
+  "16ddbadec9502c9a": "Activa XA Code SnapShots para empezar a capturar ventanas.",
   "a89203266254bb69": "La captura está lista",
   "f9e09253d998c3a3": "Ahora, elige tu atajo.",
   "76a265aaea458a65": "La captura automática no está disponible",
   "a34017c7bb90d72b": "Usa Hacer captura en la paleta de comandos para elegir una ventana.",
   "9368ba432b822921": "No se pudo configurar la extensión",
-  "b699ae86604091ff": "Revisa T3 Code SnapShots en Extensiones de GNOME e inténtalo de nuevo.",
+  "cf58875c74b0bd60": "Revisa XA Code SnapShots en Extensiones de GNOME e inténtalo de nuevo.",
   "b330a212b79494e3": "Volvamos a intentarlo",
   "b2ade4e31e35e148": "No se pudieron comprobar las capturas. Inténtalo de nuevo para continuar.",
   "40ad1b4baf743921": "Comprobar el acceso de captura",
@@ -20144,7 +20144,7 @@
   "0cc7fef8947a1735": "Prueba a reinstalar el asistente de captura y vuelve a comprobarlo.",
   "09b4a36d585552d2": "Actualiza el asistente de captura",
   "b360e6afc4560223": "Permite las capturas",
-  "be40edef8eae1849": "El asistente de captura de T3 Code te permite capturar otras apps y volver a tu borrador. Viene incluido con T3 Code.",
+  "57b30701581d644f": "El asistente de captura de XA Code te permite capturar otras apps y volver a tu borrador. Viene incluido con XA Code.",
   "1c17416799e52ded": "Elige una ventana cada vez",
   "83c414f0c86928ae": "Tu escritorio no admite la captura automática. En su lugar, elegirás la ventana que capturar.",
   "f23678ed61f02362": "Puede que tu escritorio pida permiso la primera vez que captures.",
@@ -20175,7 +20175,7 @@
   "065d4e8c98bf7fd1": "Reinstalar asistente",
   "96f626130ea0ccc5": "La captura requiere atención. Vuelve atrás para comprobar el acceso.",
   "435b1ca4e061c17d": "No se pudo terminar este paso. Inténtalo de nuevo o consulta Avanzado para obtener ayuda.",
-  "cb2d986e3d65b30a": "Incluido con T3 Code. No hace falta descargar nada.",
+  "4f8eb52aab97daf3": "Incluido con XA Code. No hace falta descargar nada.",
   "e67452f247cc5272": "Desactivar extensión",
   "199401965e68b97b": "Quitar asistente de captura",
   "1da20f6040c60f86": [
@@ -20588,7 +20588,7 @@
   "4d6851557ad60082": "Cambios sin commit",
   "768b9a26068535b1": "Archivos con seguimiento editados",
   "80efb3b748eec039": [["counts"], " en todas las máquinas"],
-  "a075d846d0c9faef": "Carpeta donde se crean los nuevos worktrees, en cualquier unidad, como D:\\worktrees o ~/worktrees. Los worktrees existentes se quedan donde están. Déjalo vacío para usar la carpeta de inicio de T3.",
+  "bdfce5526792f0eb": "Carpeta donde se crean los nuevos worktrees, en cualquier unidad, como D:\\worktrees o ~/worktrees. Los worktrees existentes se quedan donde están. Déjalo vacío para usar la carpeta de inicio de XA.",
   "d8db23c37e3b4683": "Restablecer la ubicación de los worktrees al valor predeterminado",
   "06488e13efb35ebc": "Ubicación de los worktrees",
   "95e2dbc011342486": ["Reducir ", ["label"]],
@@ -20986,7 +20986,7 @@
   "2d5c2ae988aab0e2": "Ese archivo de tema no es válido.",
   "e0dba26c06830eb7": "Elegir archivos",
   "7a0519cb192a9918": "Leyendo…",
-  "d9faaa2e9a656592": "Suelta archivos .json de T3 Code o VS Code",
+  "af8ae939a4cf3ba4": "Suelta archivos .json de XA Code o VS Code",
   "d9b33fc9ec6e71e5": "Añadir un tema",
   "bd980445dcea2bc1": "o importa un archivo",
   "00980f2deaad3a4c": "JSON del tema",
@@ -21129,17 +21129,17 @@
   "ca1bdac0c5379462": ["Volver a comprobar ", ["server"]],
   "4f9386d0bebc066a": ["Más opciones de ", ["server"]],
   "68175de4e6df4d1d": ["¿Quitar ", ["server"], "?"],
-  "2354a8fa6832f30f": ["Volver a activar ", ["server"], " para los agentes en T3 Code"],
+  "b7d0593893fd7824": ["Volver a activar ", ["server"], " para los agentes en XA Code"],
   "ed16b7112186fcee": "Encontrados en tus agentes",
   "ac0e43322ffe0fa7": "Mostrar servidores de",
-  "79a8700babd53540": "Ya está en T3 Code.",
-  "4d1ac47e59ac5c68": "Usa SSE, que T3 Code no admite.",
+  "8130242baa78ece3": "Ya está en XA Code.",
+  "55cbc3dcee60df0e": "Usa SSE, que XA Code no admite.",
   "62f675cebd956a18": "Desactivado",
-  "e2ee6e4a9f2bcaaa": "Desactivado en la configuración. T3 Code mantiene su inicio de sesión.",
+  "643422ac1e0e86ab": "Desactivado en la configuración. XA Code mantiene su inicio de sesión.",
   "0462bb0803bc46c8": "Local",
-  "cc1a9b02fe13c9a9": "Se ejecuta en esta máquina. T3 Code mantiene su inicio de sesión.",
+  "c498d2821fbcea7b": "Se ejecuta en esta máquina. XA Code mantiene su inicio de sesión.",
   "4fb23f60717d69d3": "HTTP sin cifrar",
-  "507dc2d8e54de112": "HTTP sin cifrar a otra máquina; T3 Code no le enviará un inicio de sesión. T3 Code mantiene su inicio de sesión.",
+  "21327ab4a7c0a972": "HTTP sin cifrar a otra máquina; XA Code no le enviará un inicio de sesión. XA Code mantiene su inicio de sesión.",
   "eb18941d08cbd941": "Inaccesible",
   "56f2dbd498ad43c7": "No se pudo contactar con él para comprobar si requiere inicio de sesión.",
   "6e26e63dc5feafca": "Usa encabezados",
@@ -21147,7 +21147,7 @@
   "599789f783e8fee1": "Sin inicio de sesión",
   "9eac33b5dfe37339": "No necesita iniciar sesión. Todos los agentes lo reciben.",
   "df44fd2648fe2216": "Se ejecuta en esta máquina; los agentes lo inician ellos mismos.",
-  "9707bea3eb79cb1a": "HTTP sin cifrar a otra máquina; T3 Code no le enviará un inicio de sesión.",
+  "1f92b8c5821a421a": "HTTP sin cifrar a otra máquina; XA Code no le enviará un inicio de sesión.",
   "87f474254f5564fe": "Desactivado en la configuración.",
   "d7bf7c4fdd617190": "Comprobando tus servidores MCP…",
   "0b5843cf39b250c2": "No se pudieron comprobar tus servidores MCP",
@@ -21164,10 +21164,10 @@
   "09699211838572a5": "Requiere inicio de sesión",
   "4cfc9c05b5b568d7": "Otros servidores",
   "ce3e67b64d87bb9c": "Cerrando sesión…",
-  "b8754f7527d78d38": "Los agentes dejan de recibirlo de T3 Code, y T3 Code cierra su sesión en él.",
-  "e1c877654d08f0ac": "Los agentes dejan de recibirlo de T3 Code.",
+  "210309bb1d239f88": "Los agentes dejan de recibirlo de XA Code, y XA Code cierra su sesión en él.",
+  "f5dbcccef94d29ff": "Los agentes dejan de recibirlo de XA Code.",
   "6e033e6754f40bdd": "Activar",
-  "871c4d2ef9412bb1": "Servidores de la configuración propia de tus agentes. Añadir uno lo copia a T3 Code sin cambiar sus archivos.",
+  "c763a01f41d954bb": "Servidores de la configuración propia de tus agentes. Añadir uno lo copia an XA Code sin cambiar sus archivos.",
   "7d15dc75ec276b91": "Leyendo las configuraciones de tus agentes…",
   "14f96c8b70800339": "No se pudieron leer las configuraciones de tus agentes",
   "afa0931235ed3081": "No se encontraron servidores MCP",
@@ -21175,9 +21175,9 @@
   "3a47c1420ef44a91": "Todos los agentes",
   "e9f4c03a60bb16e0": "Origen",
   "1c5d25b5c3efcf91": "Transporte SSE",
-  "21e94917129d1ec8": "Añadido",
+  "a87cf48a44f45518": "Añadido",
   "3b7f35692d960ae2": "No compatible",
-  "954a6cf2ca4a8afd": "Añadir",
+  "d366fe3674a52b9f": "Añadir",
   "885c3f0f158e54e3": "Monoespaciada del sistema",
   "fcb3d30a4941a9ff": "Restablecer la fuente de la interfaz al valor predeterminado",
   "cd06083d34011f56": "Todo lo que está fuera de los bloques de código y la terminal.",
@@ -21220,7 +21220,7 @@
   ],
   "203b0c7de6b8a59b": ["¿Cambiar a ", ["label"], "?"],
   "b12bea69716ccd10": "Las actualizaciones de esta app están desactivadas aquí, así que reinstálala tú para cambiar.",
-  "b5e89aa812a44aa8": "Si T3 Code no se vuelve a abrir tras reiniciarse, ábrelo de nuevo.",
+  "4f6d301b72d80fd2": "Si XA Code no se vuelve a abrir tras reiniciarse, ábrelo de nuevo.",
   "af1ffbe630449b72": ["Cambiar a ", ["label"]],
   "3f2a49a89d19f97d": [
     "Cambiar a ",
@@ -21431,7 +21431,7 @@
   "d0e96f3fe761fab8": "Endpoint de API personalizado",
   "8666717172688da8": "Comprobando el estado del proveedor",
   "e855a298a345f695": "Esperando a que el servidor informe de los detalles de instalación y autenticación.",
-  "c0e943a50a58a9bf": "Este proveedor está instalado, pero desactivado para las nuevas sesiones de T3 Code.",
+  "0848239b4c78dadb": "Este proveedor está instalado, pero desactivado para las nuevas sesiones de XA Code.",
   "0e32cc7d63961210": "No encontrado",
   "f07b905ec4f8c3cb": "No se detectó la CLI en el PATH.",
   "08edaeb8f59af541": ["No autenticado · ", ["method"]],
@@ -21808,7 +21808,7 @@
   "5d79960ab601b701": "Elegir atajo",
   "2fbd421139ce3c29": "Atrás",
   "c4828c33d09ed09c": "Adelante",
-  "18600b36873c0a35": "Inicio de T3 Code",
+  "92a681376d4aa51f": "Inicio de XA Code",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -21826,7 +21826,7 @@
   "559c03ba240f117f": "El servidor de este equipo aún no está conectado",
   "4f9941ad8ed5c541": "Inténtalo de nuevo cuando se conecte.",
   "9a31dcf7a4717ebd": ["No se pudo añadir \"", ["name"], "\""],
-  "b77bc7ec08065beb": "T3 Code no pudo leer la ruta de la carpeta.",
+  "c61d5e5248dfa076": "XA Code no pudo leer la ruta de la carpeta.",
   "975137f883225ea8": "Solo se pueden añadir carpetas como proyectos",
   "b1334089f58d4000": "Suelta archivos en un hilo para adjuntarlos.",
   "ba96aa0a018ba351": "Suelta carpetas para añadir proyectos",
@@ -21843,10 +21843,10 @@
   "20de429f218cecde": [["name"], " está sobrecargado"],
   "cc68f10e6c5a1150": "Los agentes esperan una y otra vez mientras el sistema libera memoria, así que pueden dejar de responder. Detener el agente más grande ayuda al resto.",
   "86bfd4007360f1b2": "Los agentes fallan cuando el disco se llena. Elimina los worktrees que ya no necesites.",
-  "54088d2b7b56b87b": [
+  "aa1af973fcf74ec2": [
     "Quedan ",
     ["free"],
-    " donde T3 Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites."
+    " donde XA Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites."
   ],
   "79c1175191d93fb9": "El trabajo espera una CPU libre la mayor parte del tiempo, así que los agentes y las compilaciones van lentos.",
   "a6932d527b6e3772": "El trabajo espera la mayor parte del tiempo a lecturas y escrituras del disco, así que los agentes van lentos.",
@@ -22151,7 +22151,7 @@
   "3d9a2f6b9c114039": "Proveedores",
   "f4baf8deafbb227d": "Omitido",
   "f938bb483eb3d189": "se reinicia el último",
-  "c7a96a282279387e": "actualiza T3 Code en ese equipo",
+  "058c9366704be809": "actualiza XA Code en ese equipo",
   "4a537961b4c9ed6d": "sin conexión",
   "b65827a0bb2842d9": "requiere una actualización manual",
   "034c3b83bc55849a": ["en el canal ", ["channel"]],
@@ -22399,8 +22399,8 @@
   "ef55990f7990c126": [["machine"], ": ", ["failure"]],
   "a7be9c004ebea0fa": ["No ha vuelto tras ", ["minutes"], " minutos"],
   "2d7f09fb99b5c4a9": "No se aplicó la actualización",
-  "03deefc7f37055c1": [
-    "T3 Code sigue en ",
+  "177165c12c5ee271": [
+    "XA Code sigue en ",
     ["current"],
     ". Vuelve a instalar ",
     ["version"],
@@ -22432,13 +22432,13 @@
   "e7bc1ae8c3cc7ad1": [["step"], ", paso ", ["number"], ", ", ["summary"]],
   "714f828e9d55616b": [["step"], ", paso ", ["number"]],
   "8d802467f2a7f93b": "¿Mostrar el uso de los agentes?",
-  "7722abfa18e471c0": "T3 Code lee esto de cada agente en todo el sistema. Elige qué agentes permitir.",
+  "86b3fab2e6c925d7": "XA Code lee esto de cada agente en todo el sistema. Elige qué agentes permitir.",
   "d0eb90f0a42166b7": "No permitir",
   "c23c1f8ee3808edb": "Permitir",
   "bdce0ad68690fdc1": "Lee su historial de sesiones y su inicio de sesión para asociar los límites a tu cuenta y consultar a Anthropic tus créditos de reinicio.",
   "693a46777fff9c2c": "Lee su base de datos de uso y su clave de Go para consultar a OpenCode tus límites de Go.",
   "642b2fc0473884a4": "Lee su historial de conversaciones y su inicio de sesión para consultar a Google tus límites.",
-  "c28218a21b0c1bc4": "Consulta a Grok Build el uso de tu cuenta con la clave de API que diste a T3 Code.",
+  "055db34c1479e88e": "Consulta a Grok Build el uso de tu cuenta con la clave de API que diste an XA Code.",
   "dd05e52097323d6a": "Lee su historial de sesiones.",
   "7c9ec5cf59c9dbda": "Por encima del ritmo: gastas más rápido de lo que avanza la ventana",
   "5c8b7faca2aff2b3": "Al ritmo de la ventana",
@@ -22538,7 +22538,7 @@
       "v": "v"
     }
   ],
-  "2bebb2c9c65ced7b": "T3 Code no puede mostrar los límites de las conexiones de ChatGPT. Consulta tu uso en ChatGPT o usa un inicio de sesión con suscripción de Codex CLI para ver los límites aquí.",
+  "04ee3877d8d7b20e": "XA Code no puede mostrar los límites de las conexiones de ChatGPT. Consulta tu uso en ChatGPT o usa un inicio de sesión con suscripción de Codex CLI para ver los límites aquí.",
   "8bd6f07136317c8f": "Ningún proveedor de los entornos seleccionados informa de límites de suscripción.",
   "d57eef71f53204b9": "Coste",
   "794c799ae95f95cd": "Sin precio",
@@ -23188,7 +23188,7 @@
   "16f1a3f1b6ae2035": "Este hilo ya no existe.",
   "4963c6955bddfb92": "Cargando el hilo…",
   "11dd359b78813cb2": "Ruta de navegación de flujos de trabajo",
-  "6dee991a67aeabcf": "Entorno",
+  "93b3a3b6bf34ae8a": "Entorno",
   "1cc2901cea59419c": "Cómo mostrar los flujos de trabajo",
   "5a91caa9e89d9378": "Definiciones",
   "97c2f81dfd3f97c7": "Los flujos de trabajo están desactivados",

@@ -7,7 +7,7 @@ import type {
   DesktopXaAuthLockReason,
   DesktopXaAuthState,
 } from "@t3tools/contracts";
-import { T, useGT } from "gt-react";
+import { GTProvider, T, useGT } from "gt-react";
 import React, { useState } from "react";
 import ReactDOM from "react-dom/client";
 
@@ -15,33 +15,39 @@ import { Alert, AlertDescription } from "../components/ui/alert";
 import { Button } from "../components/ui/button";
 import { Input } from "../components/ui/input";
 import { StandalonePage, StandalonePageHeader } from "../components/ui/standalone-page";
-import { I18nProvider } from "../i18n/I18nProvider";
+import { initializeI18n } from "../i18n/initializeI18n";
+import { resolveWebLocaleSelection } from "../i18n/locales";
 
 type XaAuthBridge = DesktopBridge["xaAuth"];
 
-/** Shows the sign-in screen in place of the app and resolves once an active employee is in. */
-export function showXaSignIn(bridge: XaAuthBridge, initial: DesktopXaAuthState): Promise<void> {
-  return new Promise((resolve) => {
-    const root = ReactDOM.createRoot(document.getElementById("root") as HTMLElement);
-    let unsubscribe = () => {};
-    const show = (state: DesktopXaAuthState) => {
-      if (state.status === "active") {
-        unsubscribe();
-        root.unmount();
-        resolve();
-        return;
-      }
-      root.render(
-        <React.StrictMode>
-          <I18nProvider>
-            <XaSignInScreen bridge={bridge} onState={show} reason={state.reason} />
-          </I18nProvider>
-        </React.StrictMode>,
-      );
-    };
-    unsubscribe = bridge.onState(show);
-    show(initial);
-  });
+/**
+ * Shows the sign-in screen in place of the app. Once an active employee is in, the page reloads
+ * so the app boots exactly as it does for someone already signed in.
+ */
+export function showXaSignIn(bridge: XaAuthBridge, initial: DesktopXaAuthState): void {
+  // The app's own i18n runtime reads settings from the backend, which a locked app cannot reach.
+  initializeI18n();
+  const { catalogLocale } = resolveWebLocaleSelection(
+    "system",
+    navigator.languages,
+    window.desktopBridge?.getPreferredSystemLanguages(),
+  );
+  const root = ReactDOM.createRoot(document.getElementById("root") as HTMLElement);
+  const show = (state: DesktopXaAuthState) => {
+    if (state.status === "active") {
+      window.location.reload();
+      return;
+    }
+    root.render(
+      <React.StrictMode>
+        <GTProvider locale={catalogLocale}>
+          <XaSignInScreen bridge={bridge} onState={show} reason={state.reason} />
+        </GTProvider>
+      </React.StrictMode>,
+    );
+  };
+  bridge.onState(show);
+  show(initial);
 }
 
 function XaSignInScreen({

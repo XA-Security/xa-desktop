@@ -109,6 +109,9 @@ const WHOLE_TEXT_NAMES = new Set([
 
 // Names shown as-is in every language. Removed from the text before looking for words.
 const PROPER_NOUNS = [
+  "XA Code",
+  "XA Connect",
+  // The mobile apps, which this fork does not ship, keep the upstream names.
   "T3 Code",
   "T3 Connect",
   "T3 Chat",

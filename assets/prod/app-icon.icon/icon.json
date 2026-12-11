@@ -1,16 +1,44 @@
 {
   "fill": {
-    "solid": "display-p3:0.00000,0.00000,0.00000,1.00000"
+    "linear-gradient": [
+      "display-p3:0.15442,0.15719,0.16098,1.00000",
+      "display-p3:0.00000,0.00000,0.00000,1.00000"
+    ]
   },
   "groups": [
     {
+      "blur-material": null,
+      "hidden": false,
       "layers": [
         {
-          "image-name": "text.svg",
-          "name": "Text",
+          "glass": true,
+          "hidden": true,
+          "image-name": "group-R5.svg",
+          "name": "group-R5",
           "position": {
-            "scale": 8.5,
+            "scale": 4.7,
+            "translation-in-points": [8, 12]
+          }
+        },
+        {
+          "glass": true,
+          "hidden": true,
+          "image-name": "g1.svg",
+          "name": "g1",
+          "position": {
+            "scale": 0.7,
             "translation-in-points": [0, 0]
+          }
+        },
+        {
+          "blend-mode": "normal",
+          "glass": false,
+          "hidden": false,
+          "image-name": "xa_logo_lemon.svg",
+          "name": "xa_logo_lemon",
+          "position": {
+            "scale": 1.25,
+            "translation-in-points": [0, -3]
           }
         }
       ],

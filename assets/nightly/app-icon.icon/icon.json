@@ -1,89 +1,54 @@
 {
   "fill": {
-    "automatic-gradient": "display-p3:0.00000,0.00000,0.00000,1.00000"
+    "linear-gradient": [
+      "display-p3:0.15442,0.15719,0.16098,1.00000",
+      "display-p3:0.00000,0.00000,0.00000,1.00000"
+    ]
   },
   "groups": [
     {
+      "blur-material": null,
+      "hidden": false,
       "layers": [
         {
           "glass": true,
-          "image-name": "text.svg",
-          "name": "Text",
+          "hidden": true,
+          "image-name": "group-R5.svg",
+          "name": "group-R5",
           "position": {
-            "scale": 8.5,
+            "scale": 4.7,
+            "translation-in-points": [8, 12]
+          }
+        },
+        {
+          "glass": true,
+          "hidden": true,
+          "image-name": "g1.svg",
+          "name": "g1",
+          "position": {
+            "scale": 0.7,
             "translation-in-points": [0, 0]
           }
         },
         {
+          "blend-mode": "normal",
           "glass": false,
-          "image-name": "cloud-upper-right.svg",
-          "name": "Cloud Upper Right",
-          "opacity": 1,
-          "position": {
-            "scale": 15,
-            "translation-in-points": [387.9605131881942, -134.30064713259117]
-          }
-        },
-        {
-          "glass": false,
-          "image-name": "cloud-lower-left.svg",
-          "name": "Cloud Lower Left",
-          "position": {
-            "scale": 25,
-            "translation-in-points": [-309.63750000000005, 268.66077693836917]
-          }
-        },
-        {
-          "glass": true,
           "hidden": false,
-          "image-name": "background.svg",
-          "name": "Background",
+          "image-name": "xa_logo_lemon.svg",
+          "name": "xa_logo_lemon",
           "position": {
-            "scale": 8.1,
-            "translation-in-points": [0, -2.171875]
+            "scale": 1.25,
+            "translation-in-points": [0, -3]
           }
         }
       ],
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.6
+        "opacity": 0.5
       },
       "translucency": {
         "enabled": true,
-        "value": 0.2
-      }
-    },
-    {
-      "layers": [],
-      "shadow": {
-        "kind": "neutral",
-        "opacity": 0.6
-      },
-      "translucency": {
-        "enabled": true,
-        "value": 0.2
-      }
-    },
-    {
-      "layers": [],
-      "shadow": {
-        "kind": "neutral",
-        "opacity": 0.6
-      },
-      "translucency": {
-        "enabled": true,
-        "value": 0.2
-      }
-    },
-    {
-      "layers": [],
-      "shadow": {
-        "kind": "neutral",
-        "opacity": 0.6
-      },
-      "translucency": {
-        "enabled": true,
-        "value": 0.2
+        "value": 0.5
       }
     }
   ],

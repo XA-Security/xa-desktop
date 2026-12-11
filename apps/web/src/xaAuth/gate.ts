@@ -9,7 +9,9 @@ export async function awaitXaAccess(): Promise<void> {
   const state = await bridge.getState();
   if (state.status !== "active") {
     const { showXaSignIn } = await import("./XaSignInScreen");
-    await showXaSignIn(bridge, state);
+    showXaSignIn(bridge, state);
+    // The screen reloads the page once someone is signed in; the app never boots from here.
+    return new Promise(() => {});
   }
   // The main process has already stopped the backend; reloading puts the sign-in screen back.
   bridge.onState((next) => {
